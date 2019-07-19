@@ -9,13 +9,11 @@
 * Save Bookmarks
 
 ## Check Sites & Accounts
-* Check Email Account - https://mail.google.com/
-* Check Jira Account - https://isbxcorp.atlassian.net/
-* Check your email for invitation
-* Check Bitbucket Account - https://bitbucket.org/
-* Check your email for invitation
-* Check Jenkins Account - http://10.0.1.9:8080/ ( guestuser / Isbx123! )
-* Check Knowledge Base - https://sites.google.com/isbx.com/knowledge-base-v2/home
+* Check Email Account
+* Check Jira Account (Check your email for invitation)
+* Check Bitbucket Account (Check your email for invitation)
+* Check Jenkins Account
+* Check Knowledge Base (This Wiki)
 
 ## Setup Development Machine
 * Setup for Android Development
