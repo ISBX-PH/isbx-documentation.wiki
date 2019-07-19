@@ -1,4 +1,4 @@
-Welcome to the ISBX Documentation Wiki!
+# Welcome to the ISBX Documentation Wiki!
 
 ## Table of Contents
 
