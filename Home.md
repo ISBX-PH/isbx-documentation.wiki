@@ -9,4 +9,5 @@
 5. [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
 6. [Creating Test Cases](https://github.com/ISBX-PH/isbx-documentation/wiki/Creating-Test-Cases)
 7. [Creating Tickets](https://github.com/ISBX-PH/isbx-documentation/wiki/Creating-Tickets)
+8. [Ticket Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Ticket-Testing)
 
