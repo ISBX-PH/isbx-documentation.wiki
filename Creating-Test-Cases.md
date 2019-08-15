@@ -32,10 +32,10 @@ Do not assume any requirements by your own. If there are unclear, misleading or 
 
 
 ### Sources:
-[Importance of test cases ](https://blog.e-zest.com/why-test-cases-are-so-important/)
-[Wireframe](https://en.wikipedia.org/wiki/Website_wireframe)
-[Comps](https://en.wikipedia.org/wiki/Comprehensive_layout)
-[Business Rules](https://en.wikipedia.org/wiki/Business_rule)
-[Test Cases](http://softwaretestingfundamentals.com/test-case/)
-[Guidelines for writing test cases](http://www.softwaretestingclass.com/tips-guidelines-for-writing-test-cases/)
+* [Importance of test cases ](https://blog.e-zest.com/why-test-cases-are-so-important/)
+* [Wireframe](https://en.wikipedia.org/wiki/Website_wireframe)
+* [Comps](https://en.wikipedia.org/wiki/Comprehensive_layout)
+* [Business Rules](https://en.wikipedia.org/wiki/Business_rule)
+* [Test Cases](http://softwaretestingfundamentals.com/test-case/)
+* [Guidelines for writing test cases](http://www.softwaretestingclass.com/tips-guidelines-for-writing-test-cases/)
 
