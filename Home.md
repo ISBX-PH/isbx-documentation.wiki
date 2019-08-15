@@ -7,4 +7,5 @@
 3. [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions)
 4. [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist)
 5. [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
+6. [Creating Test Cases](https://github.com/ISBX-PH/isbx-documentation/wiki/Creating-Test-Cases)
 
