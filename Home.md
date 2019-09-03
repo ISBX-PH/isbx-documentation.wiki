@@ -10,3 +10,4 @@
 6. [Manual Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Manual-Testing)
 7. [Automation Setup](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Setup)
 8. [Automation Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Testing)
+9. [QA End Of Day Report](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-End-Of-Day-Report)
