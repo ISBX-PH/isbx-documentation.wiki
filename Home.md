@@ -7,6 +7,6 @@
 3. [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions)
 4. [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist)
 5. [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
-6. [Manual Testing]()
+6. [Manual Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Manual-Testing)
 7. [Automation Setup](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Setup)
 8. [Automation Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Testing)
