@@ -1,1 +1,2 @@
-1. [Automation Testing with Selenium - Basic](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Testing-with-Selenium-Basic)
+* [Automation Testing with Selenium - Basic](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Testing-with-Selenium-Basic)
+* [Automation Testing with Selenium - Intermediate](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Testing-with-Selenium-Intermediate)
