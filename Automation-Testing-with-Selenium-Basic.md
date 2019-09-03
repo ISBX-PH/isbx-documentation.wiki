@@ -20,6 +20,8 @@
      * [Polymorphism](https://www.toolsqa.com/java/basic-java-programming/polymorphism/)
      * [Exception Handling](https://www.toolsqa.com/java/basic-java-programming/exception-handling-2/) 
 
+_Note: You can also try [this](https://www.codecademy.com/learn/learn-java) interactive java tutorial._
+
 ## WebDriver Commands – Selenium Tutorial
 * [Browser Commands](https://www.toolsqa.com/selenium-webdriver/selenium-webdriver-browser-commands/)
 * [Browser Navigation Commands](https://www.toolsqa.com/selenium-webdriver/selenium-navigation-commands/)
