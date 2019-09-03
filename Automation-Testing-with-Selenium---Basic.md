@@ -2,10 +2,7 @@
 * [What is Automation its Process, Benefits & Tools?](https://www.guru99.com/automation-testing.html) 
 * [Selenium Introduction](https://www.toolsqa.com/selenium-webdriver/selenium-introduction/)
 
-## Prerequisites
-* Before learning the concepts of Selenium, you should have a basic understanding of java or any other object-oriented programming language.
-* You also need to learn about locators and Xpath
-### Java
+## Java
 * Basic
      * [Data Types and Variables](https://www.toolsqa.com/java/basic-java-programming/data-types-variables/)
      * [Operators](https://www.toolsqa.com/java/basic-java-programming/operators/)
@@ -21,9 +18,18 @@
           * [Non Access Modifiers](https://www.toolsqa.com/java/basic-java-programming/modifiers-non-access-modifiers/)
      * [Inheritance](https://www.toolsqa.com/java/basic-java-programming/inheritance-protected-super-final-keywords/)
      * [Polymorphism](https://www.toolsqa.com/java/basic-java-programming/polymorphism/)
-     * [Exception Handling](https://www.toolsqa.com/java/basic-java-programming/exception-handling-2/)
+     * [Exception Handling](https://www.toolsqa.com/java/basic-java-programming/exception-handling-2/) 
 
-### Locators and XPath
+## WebDriver Commands – Selenium Tutorial
+* [Browser Commands](https://www.toolsqa.com/selenium-webdriver/selenium-webdriver-browser-commands/)
+* [Browser Navigation Commands](https://www.toolsqa.com/selenium-webdriver/selenium-navigation-commands/)
+* [WebElement Commands](https://www.toolsqa.com/selenium-webdriver/webelement-commands/)
+* [FindElements Commands](https://www.toolsqa.com/selenium-webdriver/find-element-selenium/)
+* [Check Box & Radio buttons](https://www.toolsqa.com/selenium-webdriver/checkbox-radio-button-operations/)
+* [Drop Down & Multiple Selects](https://www.toolsqa.com/selenium-webdriver/dropdown-multiple-select-operations/)
+* [WebTable Handling](https://www.toolsqa.com/selenium-webdriver/handle-dynamic-webtables-in-selenium-webdriver/)
+
+## Locators and XPath
 * [Finding Elements using Browser Inspector](https://www.toolsqa.com/selenium-webdriver/finding-elements-using-browser-inspector/)
 * [XPath, FireBug and FirePath](https://www.toolsqa.com/selenium-webdriver/xpath-firebug-firepath/)
 * [Choosing Effective XPaths](https://www.toolsqa.com/selenium-webdriver/choosing-effective-xpath/)
