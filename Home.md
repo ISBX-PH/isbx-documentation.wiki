@@ -11,4 +11,4 @@
 7. [Creating Tickets](https://github.com/ISBX-PH/isbx-documentation/wiki/Creating-Tickets)
 8. [Ticket Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Ticket-Testing)
 9. [Automation Setup](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Setup)
-10. [Automation Testing]()
+10. [Automation Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Testing)
