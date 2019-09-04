@@ -1,6 +1,6 @@
 # Reports
-## Types
-### Cases
+### Types
+#### Cases
 * Reports related to test cases design.
      1. **Activity Summary** - summary of new and updated test cases.
      2. **Coverage for Reference** - test case coverage for references in coverage matrix.
@@ -11,19 +11,19 @@
           * Type; etc
      4. **Status Tops** - test cases with the highest amount of results for the selected statuses, grouped by status.
 
-### Defects 
+#### Defects 
 * These reports are related to defects found.
      1. **Summary** - found defects for a milestone, test plans or test runs.
      2. **Summary for Cases** - found defects for test cases in coverage matrix.
      3. **Summary for References** - found defects for references and their test cases in a coverage matrix.
 
-### Results
+#### Results
 * These reports are related to test run results.
      1. **Comparison for Cases** - shows the results for test cases in a coverage & comparison matrix.
      2. **Comparison for References** - result for test cases in a coverage & comparison matrix.
      3. **Property Distribution** - tests, grouped by a selected attribute, for a given project, milestone or specific test run.
 
-### Summary
+#### Summary
 * Progress at milestone, plan or cases level.
 * Shows the summary and overview for:
      1. **Milestone**
@@ -31,10 +31,10 @@
      3. **Project**
      4. **Runs**
 
-### Users
+#### Users
 * **Workload Summary** - current workload for the users of entire project, a specific milestone or test runs.
 
-# Create Report
+## Create Report
 * Go to the report tab and click one of the listed reports at right side, or navigate to Overview, Test Runs & Results or Test Cases tab and click on Report icon. It will display the Add Report page with the following fields and sections:
      * Name
      * Description
