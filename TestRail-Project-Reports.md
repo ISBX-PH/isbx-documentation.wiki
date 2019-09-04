@@ -33,5 +33,15 @@
 ### Users
 * **Workload Summary** - shows the current workload for the users of entire project, a specific milestone or test runs.
 
+# Create Report
+* Go to the report tab and click one of the listed reports at right side, or navigate to Overview, Test Runs & Results or Test Cases tab and click on Report icon. It will display the Add Report page with the following fields and sections:
+     * Name
+     * Description
+     * Report Option - you can select the characteristic of Report here. 
+          * Grouping and Changes
+          * Sections
+          * Test Cases  
+
+
 ----
 [Source](https://www.tutorialspoint.com/testrail/testrail_reports.htm)
