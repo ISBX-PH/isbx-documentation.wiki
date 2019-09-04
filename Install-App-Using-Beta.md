@@ -5,3 +5,6 @@
 * Click the "Download" button to install the Beta app
 * Click the “Next” button to accept the Crashlytics Beta Terms of Service.
 * Click the “Download” button to install your app’s build.
+
+----
+[Source](https://docs.fabric.io/android/beta/beta-walkthrough.html)
