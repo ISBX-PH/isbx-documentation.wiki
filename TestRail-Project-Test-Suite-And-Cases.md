@@ -8,4 +8,4 @@
 A test case in TestRail consists of a description of the test's prerequisites, a list of test steps and the expected result.
 * In TestRail, test cases are organized into test suites.
 
-[Here](https://github.com/ISBX-PH/isbx-documentation/wiki/Creating-Test-Cases) are some notes for creating test cases.
+[Here](https://github.com/ISBX-PH/isbx-documentation/wiki/Creating-Test-Cases) are some notes in creating test cases.
