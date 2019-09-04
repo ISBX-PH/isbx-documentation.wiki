@@ -6,5 +6,4 @@
 * [Reports](https://github.com/ISBX-PH/isbx-documentation/wiki/TestRail-Project-Reports)
 
 
-
-
+If you want to learn more about TestRail, you can visit this [page](https://www.tutorialspoint.com/testrail/index.htm).
