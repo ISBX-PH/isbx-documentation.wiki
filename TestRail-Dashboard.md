@@ -17,3 +17,7 @@ _Note: Only the users with the admin role can add new projects to TestRail._
 
 ## Help & Feedback
 * TestRail provides many useful ways to interact with users. it has User Guide, Videos, Support Forums, Keyboard Shortcuts etc. User can access blogs, follow on Twitter and can subscribe for Newsletter of Gurock.
+
+
+----
+[Source](https://www.tutorialspoint.com/testrail/testrail_dashboard.htm)
