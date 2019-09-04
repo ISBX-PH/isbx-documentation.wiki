@@ -26,3 +26,6 @@
 ----
 
 Once a test run has been completed, you can close it from the run's edit page. Tests of a closed run cannot be edited or changed, changes in associated test cases will not be also applied.
+
+----
+[Source](https://www.tutorialspoint.com/testrail/testrail_test_runs.htm)
