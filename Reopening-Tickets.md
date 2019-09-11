@@ -15,5 +15,5 @@
                * Is the issue consistently replicable? (yes, no - intermittent) 
      * What are the devices/platforms used in testing (both working and not working)?
      * What is the build number or version number?
-* After adding a comment to the ticket, depending on the process followed by the project, reopen and reassign the ticket to the developer who fixed the ticket.
+* After adding a comment to the ticket reopen and reassign the ticket to the developer who fixed the ticket.
     
