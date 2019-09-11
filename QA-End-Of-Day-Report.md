@@ -1,5 +1,5 @@
 In your end of day report, you can include the following if applicable:
-* Summary of what you did/Accomplishments
+* Summary of what you did/accomplishments
 * List of tested/worked on tickets
 * List of created tickets
 * Blockers
