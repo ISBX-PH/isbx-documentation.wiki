@@ -5,7 +5,7 @@
 
 # What should be done in the ticket before closing:
 * Aside from the linked test cases, we should also add a comment. The comment is recommended to answer the following:
-     * What has been tested in the ticket?
+     * What has been tested in the ticket? This can be summarized.
      * Is the fix working fine?
      * If there are regression issues from this ticket that are addressed in separate ticket/s:
           * What are the issues?
