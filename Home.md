@@ -26,7 +26,19 @@ This may include also onboarding new Developers/QAs in their [First Day @ Work](
 
 The project manager, gives high-level goals for each iterations. And the project lead checks, manages, and coordinates with the different platform teams like Server API, and keeping all of the platforms in the same page. The platform leads will then chop the high-level goals into small bits and pass into the __JUNIOR DEVELOPERS__.
 
-The junior developers will work on these small bits of work in separate branches. And once they are finished they'll make a pull request to the main branch. The platform lead will then look into the code and the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Rinse and repeat.
+
+## Git Flow
+
+Typically there are four types of branches:
+
+* `master` - Code that matches the production.
+* `develop` - Code that is still under development.
+* `feature/` - An individual feature.
+* `hotfix/` - Usually bug fixes.
+
+When developing a new feature, the Developers/QAs will branch out from the `develop` branch. And make commits to that separate branch. For its naming conventions, please check: [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions). Once they are finished with their feature (or bugfix), they'll make a Pull Request to the `develop` branch using this guideline: [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist)
+
+The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Rinse and repeat.
 
 
 ## Development Phases
