@@ -1,7 +1,7 @@
 # Software Development Lifecycle
 
 
-## Project Requirements
+## Pre-Project Phase
 
 The project starts when a client contacts the company or the company makes a software proposal to the client. During this time the client tells to the **PROJECT MANAGER** his visions about the project. During this time, two artifacts are made:
 
@@ -13,7 +13,7 @@ Once both the client and the project manager agrees on the specifications, they 
 Once the project starts, the project lead and the project manager with the help of the CTO form a team. Most of the time there would be at least 2 developers per platform and the platforms could be: Server, CMS, iOS, and Android. Per platform, there would be a __PLATFORM LEAD__. Also this is the time where the QAs are also drafted. Once the project team is completed, then the first meeting would be conducted called __KICKOFF MEETING__. Where the requirements are presented to the team.
 
 
-## Project Phases
+## On-Project Phases
 
 Every phase lasts usually 2-3 weeks. Everyday everyone would meet for around 15mins in the morning to discuss: What they did, what they are doing, and any blockers. And at the end of the phases, everyone submits their builds for review or demo. Rinse and repeat until the project is done.
 
