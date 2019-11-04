@@ -13,7 +13,18 @@ Once both the client and the project manager agrees on the specifications, they 
 Once the project starts, the project lead and the project manager with the help of the CTO form a team. Most of the time there would be at least 2 developers per platform and the platforms could be: Server, CMS, iOS, and Android. Per platform, there would be a __PLATFORM LEAD__. Also this is the time where the QAs are also drafted. Once the project team is completed, then the first meeting would be conducted called __KICKOFF MEETING__. Where the requirements are presented to the team.
 
 
-## Initial Phases
+## Project Phases
+
+Every phase lasts usually 2-3 weeks. Everyday everyone would meet for around 15mins in the morning to discuss: 
+
+* What they did
+* What they are doing, 
+* Any blockers
+
+And at the end of the phases, everyone submits their builds for review or demo. Rinse and repeat until the project is done.
+
+
+### Initial Phase
 
 During the early phases of the project normally:
 
@@ -22,12 +33,12 @@ During the early phases of the project normally:
 
 This may include also onboarding new Developers/QAs in their [First Day @ Work](https://github.com/ISBX-PH/isbx-documentation/wiki/First-Day-@-Work)
 
-## Daily Phases
+### Daily Phase
 
 The project manager, gives high-level goals for each iterations. And the project lead checks, manages, and coordinates with the different platform teams like Server API, and keeping all of the platforms in the same page. The platform leads will then chop the high-level goals into small bits and pass into the __JUNIOR DEVELOPERS__.
 
 
-## Git Flow
+### Git Flow
 
 Typically there are four types of branches:
 
@@ -39,8 +50,3 @@ Typically there are four types of branches:
 When developing a new feature, the Developers/QAs will branch out from the `develop` branch. And make commits to that separate branch. For its naming conventions, please check: [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions). Once they are finished with their feature (or bugfix), they'll make a Pull Request to the `develop` branch using this guideline: [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist).
 
 The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Sometimes after a pull request been merged, merge conflict arises, for that use this guide: [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
-
-
-## Development Phases
-
-Every iteration lasts usually 2-3 weeks. Everyday everyone would meet for around 15mins in the morning to discuss: What they did, what they are doing, and for any blockers. And at the end of the iteration everyone submits their builds for review or demo. Rinse and repeat until the project is done.
