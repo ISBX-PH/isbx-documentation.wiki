@@ -20,6 +20,7 @@ During the early phases of the project normally:
 * __Engineering Department__ - Setup project, including CI/CD systems.
 * __QA Department__ - Create test cases, [Automation Setup](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Setup)
 
+This may include also onboarding new Developers/QAs in their [First Day @ Work](https://github.com/ISBX-PH/isbx-documentation/wiki/First-Day-@-Work)
 
 ## Daily Phases
 
