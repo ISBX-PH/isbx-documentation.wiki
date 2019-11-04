@@ -15,13 +15,7 @@ Once the project starts, the project lead and the project manager with the help 
 
 ## Project Phases
 
-Every phase lasts usually 2-3 weeks. Everyday everyone would meet for around 15mins in the morning to discuss: 
-
-* What they did
-* What they are doing, 
-* Any blockers
-
-And at the end of the phases, everyone submits their builds for review or demo. Rinse and repeat until the project is done.
+Every phase lasts usually 2-3 weeks. Everyday everyone would meet for around 15mins in the morning to discuss: What they did, what they are doing, and any blockers. And at the end of the phases, everyone submits their builds for review or demo. Rinse and repeat until the project is done.
 
 
 ### Initial Phase
@@ -33,7 +27,7 @@ During the early phases of the project normally:
 
 This may include also onboarding new Developers/QAs in their [First Day @ Work](https://github.com/ISBX-PH/isbx-documentation/wiki/First-Day-@-Work)
 
-### Daily Phase
+### Development Phase
 
 The project manager, gives high-level goals for each iterations. And the project lead checks, manages, and coordinates with the different platform teams like Server API, and keeping all of the platforms in the same page. The platform leads will then chop the high-level goals into small bits and pass into the __JUNIOR DEVELOPERS__.
 
