@@ -25,10 +25,18 @@ The project starts when a client contacts the company or the company makes a sof
 
 Once both the client and the project manager agrees on the specifications, they go now with the estimation. Usually, the project manager a __PROJECT LEAD__ to make an estimate for the project. Once the wireframes, comps, and estimates are ready, then the __STATEMENT OF WORK__ is signed and the project now starts.
 
-Once the project starts, the project lead and the project manager with the help of the CTO form a team. Most of the time there would be at least 2 developers per platform and the platforms could be: Server, CMS, iOS, and Android. Per platform, there would be a __PLATFORM LEAD__. Once the project team is completed, then the first meeting would be conducted called __KICKOFF MEETING__. Where the requirements are presented to the team.
+Once the project starts, the project lead and the project manager with the help of the CTO form a team. Most of the time there would be at least 2 developers per platform and the platforms could be: Server, CMS, iOS, and Android. Per platform, there would be a __PLATFORM LEAD__. Also this is the time where the QAs are also drafted. Once the project team is completed, then the first meeting would be conducted called __KICKOFF MEETING__. Where the requirements are presented to the team.
 
 
-## Daily Operations
+## Initial Phases
+
+During the early phases of the project normally:
+
+* __Engineering Department__ - Setup project, including CI/CD systems.
+* __QA Department__ - Create test cases, setup automations, 
+
+
+## Daily Phases
 
 The project manager, gives high-level goals for each iterations. And the project lead checks, manages, and coordinates with the different platform teams like Server API, and keeping all of the platforms in the same page. The platform leads will then chop the high-level goals into small bits and pass into the __JUNIOR DEVELOPERS__.
 
