@@ -5,9 +5,11 @@
 
 ![](https://github.com/ISBX-PH/isbx-documentation/blob/master/ProjectTeamComposition3.png?raw=true)
 
-* Project Manager - Manages the business-side of the project.
-* Project Lead - Manages the technical-side of the project.
-* Platform Leads - Manages their respective platforms.
+### Responsibilities
+
+#### Project Manager
+#### Project Lead
+#### Platform Lead
 
 
 ## Agile Software Development
