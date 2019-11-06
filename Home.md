@@ -9,6 +9,10 @@
 
 The overall software development process is divided into iterations, usually 1-2 weeks. And usually at the end of each iterations the teams submit their builds for review. In a daily basis, usually in the morning each of the members of the team announces: What they did, what they are doing, and for any impediments they encounter.
 
+* Project Manager - Manages the business-side of the project.
+* Project Lead - Manages the technical-side of the project.
+* Platform Leads - Manages their respective platforms.
+
 
 ## Pre-Project Phase
 
