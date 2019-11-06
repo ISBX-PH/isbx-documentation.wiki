@@ -8,8 +8,28 @@
 ### Responsibilities
 
 #### Project Manager
+
+* Gives deadlines
+
 #### Project Lead
+
+* Provides architectural structure of the project (i.e. server-client communication/interaction)
+* Maintains consistent experience for both front-end platforms (iOS and Android)
+* Provides necessary resources/access for the team (i.e. Signing Keys, Developer Console, Access)
+
 #### Platform Lead
+
+* Has the control over the platform's architecture
+* Divides high-level requirements to smaller tasks
+* Directs the team the flow or which tasks should be done first
+* Mentors teammates
+
+
+#### QA Lead
+
+* Maintains the latest requirements and test cases
+* Officiates test plans, regression testing, etc
+* Reports to each platforms for its statuses
 
 
 ## Agile Software Development
