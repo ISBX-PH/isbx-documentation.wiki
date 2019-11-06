@@ -3,7 +3,7 @@
 
 ## Project Team Composition
 
-![](https://github.com/ISBX-PH/isbx-documentation/blob/master/ProjectTeamComposition.png?raw=true)
+![](https://github.com/ISBX-PH/isbx-documentation/blob/master/ProjectTeamComposition2.png?raw=true)
 
 ## Agile Software Development
 
