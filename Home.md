@@ -1,6 +1,11 @@
 # Software Development Lifecycle
 
 
+## Agile Software Development
+
+The overall software development process is divided into iterations, usually 1-2 weeks. And usually at the end of each iterations the teams submit their builds for review. In a daily basis, usually in the morning each of the members of the team announces: What they did, what they are doing, and for any impediments they encounter.
+
+
 ## Pre-Project Phase
 
 The project starts when a client contacts the company or the company makes a software proposal to the client. During this time the client tells to the **PROJECT MANAGER** his visions about the project. During this time, two artifacts are made:
