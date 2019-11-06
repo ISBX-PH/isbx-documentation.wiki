@@ -9,10 +9,12 @@
 
 #### Project Manager
 
-* Gives deadlines
+* Directly communicates with the client.
+* Draft the initial requirements in comps and wireframes (both recently done in SketchApp), timeline, and the statement of work.
 
 #### Project Lead
 
+* Aids the Project Manager in making decisions like providing estimates.
 * Provides architectural structure of the project (i.e. server-client communication/interaction)
 * Maintains consistent experience for both front-end platforms (iOS and Android)
 * Provides necessary resources/access for the team (i.e. Signing Keys, Developer Console, Access)
@@ -37,19 +39,7 @@
 The overall software development process is divided into iterations, usually 1-2 weeks. And usually at the end of each iterations the teams submit their builds for review. In a daily basis, usually in the morning each of the members of the team announces: What they did, what they are doing, and for any impediments they encounter.
 
 
-## Pre-Project Phase
-
-The project starts when a client contacts the company or the company makes a software proposal to the client. During this time the client tells to the **PROJECT MANAGER** his visions about the project. During this time, two artifacts are made:
-
-* __Wireframes__ - Usually made using SketchApp. It contains the behavior of the app or the websites.
-* __Comps (or compilation)__ - Usually made recently using SketchApp. It contains what the app or the website looks like.
-
-Once both the client and the project manager agrees on the specifications, they go now with the estimation. Usually, the project manager a __PROJECT LEAD__ to make an estimate for the project. Once the wireframes, comps, and estimates are ready, then the __STATEMENT OF WORK__ is signed and the project now starts.
-
-Once the project starts, the project lead and the project manager with the help of the CTO form a team. Most of the time there would be at least 2 developers per platform and the platforms could be: Server, CMS, iOS, and Android. Per platform, there would be a __PLATFORM LEAD__. Also this is the time where the QAs are also drafted. Once the project team is completed, then the first meeting would be conducted called __KICKOFF MEETING__. Where the requirements are presented to the team.
-
-
-## On-Project Phases
+## Project Phases
 
 Every phase lasts usually 2-3 weeks. Everyday everyone would meet for around 15mins in the morning to discuss: What they did, what they are doing, and any blockers. And at the end of the phases, everyone submits their builds for review or demo. Rinse and repeat until the project is done.
 
