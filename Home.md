@@ -44,6 +44,8 @@ Here is an organizational chart of a typical project team:
 * Reports to each platforms for its statuses
 
 
+-----
+
 ## Agile Software Development
 
 The overall software development process is divided into iterations, usually 1-2 weeks. And usually at the end of each iterations the teams submit their builds for review. In a daily basis, usually in the morning each of the members of the team announces: What they did, what they are doing, and for any impediments they encounter.
@@ -64,6 +66,8 @@ When developing a new feature, the Developers/QAs will branch out from the `deve
 
 The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Sometimes after a pull request been merged, merge conflict arises, for that use this guide: [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
 
+
+-----
 
 ## Business Requirements
 
@@ -103,6 +107,7 @@ During the development phrase, the server team usually provides an API documenta
 ### Android Requirements
 
 Additionally for Android, recently they are mostly using Model-View-ViewModel approach. With heavy influence with Clean Code.
+
 
 -----
 
