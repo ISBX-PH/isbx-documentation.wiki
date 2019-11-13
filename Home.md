@@ -106,11 +106,19 @@ Additionally for Android, recently they are mostly using Model-View-ViewModel ap
 
 ## Software Testing
 
-### Development Testing
+### Testing Levels
 #### Unit Testing
 #### Integration Testing
 #### End-to-End Testing
 
-
-### Release Testing
+### Testing Methods
 #### Manual Testing
+#### Automated Testing
+
+### Testing Kinds
+#### Bug Verification
+#### Spot Checking
+#### Smoke/Sanity Testing
+#### Full Regression Testing
+
+
