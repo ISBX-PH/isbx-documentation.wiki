@@ -64,7 +64,7 @@ When developing a new feature, the Developers/QAs will branch out from the `deve
 The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Sometimes after a pull request been merged, merge conflict arises, for that use this guide: [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
 
 
-## Requirements Engineering
+## Business Requirements
 
 ### Initial Requirements
 
@@ -92,3 +92,7 @@ And as the project continues, the requirements evolves also:
 * Every modifications made by the client and project manager during review.
 
 Sometimes the comps and wireframes are updated. But the most updated requirements are in the QA's Test Cases.
+
+
+## Technical Requirements
+
