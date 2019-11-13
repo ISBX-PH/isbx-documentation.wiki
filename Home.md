@@ -1,4 +1,4 @@
-# ISBX Software Engineering
+# ISBX Software Development
 
 
 ## Project Team Composition
