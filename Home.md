@@ -59,6 +59,13 @@ The project starts when a client contacts the company or the company makes a sof
 
 Once both the client and the project manager agrees on the specifications, they go now with the estimation. Usually, the project manager a project lead to make an estimate for the project. Once the wireframes, comps, and estimates are ready, then the statement of work is signed and the project now starts.
 
+The first meeting would be called the __KICKOFF MEETING__ where every team member would see each other, optionally including the client. And also provide the initial requirements of the project. During the early phases of the project normally:
+
+* __Engineering Department__ - Setup project, including CI/CD systems.
+* __QA Department__ - Create test cases, [Automation Setup](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Setup)
+
+This may include also onboarding new Developers/QAs in their [First Day @ Work](https://github.com/ISBX-PH/isbx-documentation/wiki/First-Day-@-Work)
+
 
 ### On-Going Requirements
 
@@ -75,15 +82,6 @@ Sometimes the comps and wireframes are updated. But the most updated requirement
 
 Every phase lasts usually 2-3 weeks. Everyday everyone would meet for around 15mins in the morning to discuss: What they did, what they are doing, and any blockers. And at the end of the phases, everyone submits their builds for review or demo. Rinse and repeat until the project is done.
 
-
-### Initial Phase
-
-The first meeting would be called the __KICKOFF MEETING__ where every team member would see each other, optionally including the client. And also provide the initial requirements of the project. During the early phases of the project normally:
-
-* __Engineering Department__ - Setup project, including CI/CD systems.
-* __QA Department__ - Create test cases, [Automation Setup](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Setup)
-
-This may include also onboarding new Developers/QAs in their [First Day @ Work](https://github.com/ISBX-PH/isbx-documentation/wiki/First-Day-@-Work)
 
 ### Development Phase
 
