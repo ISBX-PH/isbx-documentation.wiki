@@ -120,6 +120,12 @@ Additionally for Android, recently they are mostly using Model-View-ViewModel ap
 | Difficulty |     Hard    |  Slightly Hard  |    Average    |
 | Speed      | Really Fast |       Fast      | Somewhat Slow |
 
+Explanation:
+
+* __Unit Testing__ - 
+* __Integration Testing__ -
+* __End-to-End Testing__ -
+
 ### Testing Methods
 #### Manual Testing
 #### Automated Testing
