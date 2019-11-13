@@ -106,10 +106,11 @@ Additionally for Android, recently they are mostly using Model-View-ViewModel ap
 
 ## Software Testing
 
-### Unit Testing
+### Development Testing
+#### Unit Testing
+#### Integration Testing
+#### End-to-End Testing
 
-### Integration Testing
 
-### End-to-End Testing
-
-### Manual Testing
+### Release Testing
+#### Manual Testing
