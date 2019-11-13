@@ -47,7 +47,7 @@ Here is an organizational chart of a typical project team:
 
 The overall software development process is divided into iterations, usually 1-2 weeks. And usually at the end of each iterations the teams submit their builds for review. In a daily basis, usually in the morning each of the members of the team announces: What they did, what they are doing, and for any impediments they encounter.
 
-The project manager, gives high-level goals for each iterations. And the project lead checks, manages, and coordinates with the different platform teams like Server API, and keeping all of the platforms in the same page. The platform leads will then chop the high-level goals into small bits and pass into the __JUNIOR DEVELOPERS__.
+The project manager, gives high-level goals for each iterations. And the project lead checks, manages, and coordinates with the different platform teams like Server API, and keeping all of the platforms in the same page. The platform leads will then chop the high-level goals into small bits and pass into the junior developers.
 
 
 ### Git Flow
@@ -75,7 +75,7 @@ The project starts when a client contacts the company or the company makes a sof
 
 Once both the client and the project manager agrees on the specifications, they go now with the estimation. Usually, the project manager a project lead to make an estimate for the project. Once the wireframes, comps, and estimates are ready, then the statement of work is signed and the project now starts.
 
-The first meeting would be called the __KICKOFF MEETING__ where every team member would see each other, optionally including the client. And also provide the initial requirements of the project. During the early phases of the project normally:
+The first meeting would be called the kick-off meeting where every team member would see each other, optionally including the client. And also provide the initial requirements of the project. During the early phases of the project normally:
 
 * __Engineering Department__ - Setup project, including CI/CD systems.
 * __QA Department__ - Create test cases, [Automation Setup](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Setup)
