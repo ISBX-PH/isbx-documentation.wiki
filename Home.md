@@ -120,5 +120,5 @@ Additionally for Android, recently they are mostly using Model-View-ViewModel ap
 #### Spot Checking
 #### Smoke/Sanity Testing
 #### Full Regression Testing
-
+#### Exploratory Testing
 
