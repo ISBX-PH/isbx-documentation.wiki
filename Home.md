@@ -96,3 +96,9 @@ Sometimes the comps and wireframes are updated. But the most updated requirement
 
 ## Technical Requirements
 
+During the development phrase, the server team usually provides an API documentation, either manually (using Google Docs) or automated (through the 3rd party libraries. They sometimes produce also Server/AWS documentations which contains the different servers, their configurations, and connections with each other. Meanwhile the test cases are also available to the developers.
+
+These documents serves as a reference and as a guide for the developers.
+
+
+ And the QA's test cases are readily available. This helps the rest of the 
