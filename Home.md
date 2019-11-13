@@ -114,9 +114,11 @@ Additionally for Android, recently they are mostly using Model-View-ViewModel ap
 ## Software Testing
 
 ### Testing Levels
-#### Unit Testing
-#### Integration Testing
-#### End-to-End Testing
+
+|            |   __Unit__  | __Integration__ |    __E2E__    |
+|------------|:-----------:|:---------------:|:-------------:|
+| Difficulty |     Hard    |  Slightly Hard  |    Average    |
+| Speed      | Really Fast |       Fast      | Somewhat Slow |
 
 ### Testing Methods
 #### Manual Testing
