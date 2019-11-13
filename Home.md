@@ -47,6 +47,22 @@ Here is an organizational chart of a typical project team:
 
 The overall software development process is divided into iterations, usually 1-2 weeks. And usually at the end of each iterations the teams submit their builds for review. In a daily basis, usually in the morning each of the members of the team announces: What they did, what they are doing, and for any impediments they encounter.
 
+The project manager, gives high-level goals for each iterations. And the project lead checks, manages, and coordinates with the different platform teams like Server API, and keeping all of the platforms in the same page. The platform leads will then chop the high-level goals into small bits and pass into the __JUNIOR DEVELOPERS__.
+
+
+### Git Flow
+
+Typically there are four types of branches:
+
+* `master` - Code that matches the production.
+* `develop` - Code that is still under development.
+* `feature/` - An individual feature.
+* `hotfix/` - Usually bug fixes.
+
+When developing a new feature, the Developers/QAs will branch out from the `develop` branch. And make commits to that separate branch. For its naming conventions, please check: [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions). Once they are finished with their feature (or bugfix), they'll make a Pull Request to the `develop` branch using this guideline: [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist).
+
+The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Sometimes after a pull request been merged, merge conflict arises, for that use this guide: [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
+
 
 ## Requirements Engineering
 
@@ -76,27 +92,3 @@ And as the project continues, the requirements evolves also:
 * Every modifications made by the client and project manager during review.
 
 Sometimes the comps and wireframes are updated. But the most updated requirements are in the QA's Test Cases.
-
-
-## Project Phases
-
-Every phase lasts usually 2-3 weeks. Everyday everyone would meet for around 15mins in the morning to discuss: What they did, what they are doing, and any blockers. And at the end of the phases, everyone submits their builds for review or demo. Rinse and repeat until the project is done.
-
-
-### Development Phase
-
-The project manager, gives high-level goals for each iterations. And the project lead checks, manages, and coordinates with the different platform teams like Server API, and keeping all of the platforms in the same page. The platform leads will then chop the high-level goals into small bits and pass into the __JUNIOR DEVELOPERS__.
-
-
-### Git Flow
-
-Typically there are four types of branches:
-
-* `master` - Code that matches the production.
-* `develop` - Code that is still under development.
-* `feature/` - An individual feature.
-* `hotfix/` - Usually bug fixes.
-
-When developing a new feature, the Developers/QAs will branch out from the `develop` branch. And make commits to that separate branch. For its naming conventions, please check: [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions). Once they are finished with their feature (or bugfix), they'll make a Pull Request to the `develop` branch using this guideline: [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist).
-
-The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Sometimes after a pull request been merged, merge conflict arises, for that use this guide: [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
