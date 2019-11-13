@@ -103,6 +103,7 @@ During the development phrase, the server team usually provides an API documenta
 
 Additionally for Android, recently they are mostly using Model-View-ViewModel approach. With heavy influence with Clean Code.
 
+-----
 
 ## Software Testing
 
