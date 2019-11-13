@@ -48,6 +48,29 @@ Here is an organizational chart of a typical project team:
 The overall software development process is divided into iterations, usually 1-2 weeks. And usually at the end of each iterations the teams submit their builds for review. In a daily basis, usually in the morning each of the members of the team announces: What they did, what they are doing, and for any impediments they encounter.
 
 
+## Requirements
+
+### Initial Requirements
+
+The project starts when a client contacts the company or the company makes a software proposal to the client. During this time the client tells to the project manager his visions about the project. And usually two artifacts are made:
+
+* __Wireframes__ - Usually made using SketchApp. It contains the behavior of the app or the websites.
+* __Comps (or compilation)__ - Usually made recently using SketchApp. It contains what the app or the website looks like.
+
+Once both the client and the project manager agrees on the specifications, they go now with the estimation. Usually, the project manager a project lead to make an estimate for the project. Once the wireframes, comps, and estimates are ready, then the statement of work is signed and the project now starts.
+
+
+### On-Going Requirements
+
+And as the project continues, the requirements evolves also:
+
+* Every design decisions made during the development of the software.
+* Every unforeseen edge cases and recommended and agreed behavior.
+* Every modifications made by the client and project manager during review.
+
+Sometimes the comps and wireframes are updated. But the most updated requirements are in the QA's Test Cases.
+
+
 ## Project Phases
 
 Every phase lasts usually 2-3 weeks. Everyday everyone would meet for around 15mins in the morning to discuss: What they did, what they are doing, and any blockers. And at the end of the phases, everyone submits their builds for review or demo. Rinse and repeat until the project is done.
