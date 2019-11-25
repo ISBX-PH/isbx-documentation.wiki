@@ -112,6 +112,16 @@ Additionally for Android, recently they are mostly using Model-View-ViewModel ap
 
 ### Requirements Management
 
+Requirements are divided into smaller requirements to be distributed to the team. To manage all these requirements Jira is used. These requirements are called tickets in Jira, and there are four column where each tickets go through (much like the Kanban System):
+
+* __To Do__. Tickets that are not yet started by is included in the current iteration.
+* __Development__. Ticket is currently being worked upon.
+* __Code Review__. Work is being reviewed by a senior.
+* __QA__. Ticket is ready or currently being tested by the QA.
+* __Done__. Ticket is verified to be working.
+
+There's another section where ticket can reside is the backlog. Where these are tickets that are planned to be worked but not yet on the current iteration.
+
 
 -----
 
