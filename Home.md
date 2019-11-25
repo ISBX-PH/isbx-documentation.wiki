@@ -69,9 +69,10 @@ The platform lead will then review their work using this guideline also: [Code R
 
 -----
 
-## Business Requirements
+## Requirements
+### Business Requirements
 
-### Initial Requirements
+#### Initial Requirements
 
 The project starts when a client contacts the company or the company makes a software proposal to the client. During this time the client tells to the project manager his visions about the project. And usually two artifacts are made:
 
@@ -88,7 +89,7 @@ The first meeting would be called the kick-off meeting where every team member w
 This may include also onboarding new Developers/QAs in their [First Day @ Work](https://github.com/ISBX-PH/isbx-documentation/wiki/First-Day-@-Work)
 
 
-### On-Going Requirements
+#### On-Going Requirements
 
 And as the project continues, the requirements evolves also:
 
@@ -99,14 +100,17 @@ And as the project continues, the requirements evolves also:
 Sometimes the comps and wireframes are updated. But the most updated requirements are in the QA's Test Cases.
 
 
-## Technical Requirements
+### Technical Requirements
 
 During the development phrase, the server team usually provides an API documentation, either manually (using Google Docs) or automated (through the 3rd party libraries. They sometimes produce also Server/AWS documentations which contains the different servers, their configurations, and connections with each other. Meanwhile the test cases are also available to the developers. These documents serves as a reference and guide for the developers.
 
 
-### Android Requirements
+#### Android Requirements
 
 Additionally for Android, recently they are mostly using Model-View-ViewModel approach. With heavy influence with Clean Code.
+
+
+### Requirements Management
 
 
 -----
