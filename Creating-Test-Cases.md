@@ -1,5 +1,10 @@
 # What is a Test Case? 
 * Set of conditions or variables under which a tester will _determine whether a system under test satisfies requirements or works correctly_. It can _help find problems_ in the requirements or design of an application.
+* Clarifies what needs to be done to test a system.
+* Gives us the steps which we execute in a system, the input data values which we enter in the system along with the expected results when we execute a particular test case.
+* It is not only concern with the testers. It is used by every person involved in software development process like the testing team, development team as well as the management team.
+
+
 # Guidelines for writing test cases
 ## 1. Understand Requirements
 Do not assume any requirements by your own. If there are unclear, misleading or incomplete requirements, feel free to ask questions to your business analyst of project manager. Don’t ask to developers on this.
@@ -29,10 +34,27 @@ Do not assume any requirements by your own. If there are unclear, misleading or 
 * While writing test cases you should concentrate on real life scenarios first which end user going to use day to day life activity and accordingly test cases should be prepared.
 ## 10. Every test case may or may not have defect linked but each defect should have test case linked.
 
+# Questions we can easily answer when we use test cases
+We can get the answers of the questions below from test cases and get a sense of the product and where it stands. The questions are:
+* Which modules have been tested?
+* How many test cases have been executed?
+* How many modules or features are stable?
+* Which modules need more work according to number of defects found in respective modules?
+* Are sufficient input combinations exercised and covered in test cases?
+* Does the app give out correct error messages if the user does not use it the way it was intended to be used?
+* Is the app tested on different browser or different platforms for mobile to test compatibility?
+* Does the UI conform to the specifications?
+* Are the features traceable to the requirement spec? Have all of them been covered?
+* Are the user scenarios traceable to the use case document? Have all of them been covered?
+* Are the test cases good enough? Are they finding defects?
+* Is software ready to move to production? Is testing enough?
+* And finally, what is the quality of the application?
 
+If one can get proper answers of the above questions we can comment on the stability of the whole application. We can use this as a checklist to ensure that we have not missed anything. It is also important to measure test coverage.
 
 ### Sources:
 * [Importance of test cases ](https://blog.e-zest.com/why-test-cases-are-so-important/)
+* [Importance of test case in software testing](https://www.oodlestechnologies.com/blogs/The-importance-of-Test-Case-In-Software-Testing/)
 * [Wireframe](https://en.wikipedia.org/wiki/Website_wireframe)
 * [Comps](https://en.wikipedia.org/wiki/Comprehensive_layout)
 * [Business Rules](https://en.wikipedia.org/wiki/Business_rule)
