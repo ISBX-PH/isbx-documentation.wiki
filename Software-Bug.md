@@ -56,6 +56,8 @@ Here are **some** of the reasons why bugs occur in a software:
 
 
 > To see some of the companies who suffered monumental losses due to easy errors, new software, or a bad line of code, visit this [page](https://crossbrowsertesting.com/blog/development/software-bug-cost/).
+
+> To learn more on why projects fail when the quality is poor, visit this [link](https://www.youtube.com/watch?v=uwnw7WvWpAs)
 ---
 
 ##### Sources:
