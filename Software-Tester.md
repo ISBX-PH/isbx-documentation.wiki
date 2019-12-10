@@ -66,7 +66,7 @@ As a tester, you are supposed to do many things apart from validating the softwa
    - Makes decisions about what to test, how long will it take and if the problem they're looking at is really a bug.
 
 - **Tactful and diplomatic** 
-   - A software tester is the bearer of bad news for the programmers, a good one knows how to professionally work with programmers.
+   - A software tester is the bearer of bad news for programmers, a good one knows how to professionally work with programmers.
 
 - **Persuasive** 
    - Can demonstrate and give a clear point on why the bug needs to be fixed.
@@ -90,7 +90,7 @@ As a software tester you should:
    - Should clearly understand who the end-user is, what purpose the product serves, and how it will be useful to the customer.
 
 - **Communication and collaboration skills**
-   - Software testers constantly interact with project team members so having a good communication and teamwork skills is essential.
+   - Software testers constantly interact with project team members, so having a good communication and teamwork skills are essential.
 
 - **Curiosity** 
    - Software testers need to ask meaningful questions about the quality of the product that will yield more information and help perform testing effectively.
