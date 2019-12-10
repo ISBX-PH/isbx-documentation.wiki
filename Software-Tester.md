@@ -1,5 +1,5 @@
 In this page:
-* [Software Tester's Goal](#Software-Tester's-Goal)
+* [Software Tester's Goal](#Software-Testers-Goal)
 * [Traits of a Good Software Tester](#Traits-of-a-Good-Software-Tester)
 * [Skills of a Good Software Tester](#Skills-of-a-Good-Software-Tester)
 * [Responsibilities of a Software Tester](#Responsibilities-of-a-Software-Tester)
