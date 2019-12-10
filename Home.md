@@ -126,7 +126,7 @@ There's another section where ticket can reside is the backlog. Where these are 
 -----
 
 ## Software Testing
-
+> Software testing is a critical job. With the size of and complexity of today's software, it's imperative that software testing be performed professionally and effectively.
 ### Testing Levels
 
 |            |   __Unit__  | __Integration__ |    __E2E__    |
