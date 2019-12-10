@@ -131,6 +131,9 @@ There's another section where ticket can reside is the backlog. Where these are 
 ### Software Tester
 > A [software tester](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Tester) is the **customer's eye**, they get to speak for the customer and must seek perfection
 
+### Software Bugs
+> A [software bug](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Bug) is an error, flaw or fault in a computer program or system that causes it to produce an incorrect or unexpected result, or to behave in unintended ways.
+
 ### Testing Levels
 
 |            |   __Unit__  | __Integration__ |    __E2E__    |
