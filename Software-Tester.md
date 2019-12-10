@@ -45,6 +45,7 @@ As a tester, you are supposed to do many things apart from validating the softwa
    *You can read this [article](https://www.softwaretestinghelp.com/tester-and-developer-communication/) to learn more*
 
 6. **Keep the Passion Alive**   :) 
+---
 
 
 #### Traits of a Good Software Tester
@@ -62,7 +63,7 @@ As a software tester you should:
 - Be thorough 
 - Use your best judgment
 - Be reasonable
-
+---
 
 
 #### Skills of a Good Software Tester
@@ -74,7 +75,7 @@ As a software tester you should:
 - **Curiosity** - software testers need to ask meaningful questions about the quality of the product that will yield more information and help perform testing effectively.
 - **Self-organized with no monitoring required** - knows how to prioritize and estimate task execution without any assistance. Seniors try to modify their working style to match the processes.
 - **Communication tactics to work closely with a development team.** Senior QA engineers often have to collaborate with developers: from reproducing the reported issue and emphasizing the fix for critical bugs to understanding how the bug has been fixed.
-
+---
 
 
 #### Responsibilities of a Software Tester
