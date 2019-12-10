@@ -1,5 +1,3 @@
-[[my internal link|Software Tester's Goal]]
-
 #### Software Tester's Goal
 
 As a tester, you are supposed to do many things apart from validating the software's features and looking into the product to find bugs. As a tester supposed to do the following:
