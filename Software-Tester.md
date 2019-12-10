@@ -18,7 +18,7 @@ As a tester, you are supposed to do many things apart from validating the softwa
 
      - Same developer have developed it
      - Same logic was used or applied
-     - The system/s was/were inteded to behave in a similar manner
+     - The system/s was/were intended to behave in a similar manner
 
      Therefore, once a bug is found, look for other possible places where a related bug can exist, report them and support the developer to make changes at all relevant places
 
@@ -36,7 +36,7 @@ As a tester, you are supposed to do many things apart from validating the softwa
    - Explore other products
      - Understand why they are popular (if they are popular)
      - Understand why they failed (if they failed)
-     - Analyze the market trends and demans from user
+     - Analyze the market trends and demands from user
 
 5. **Communicate Practical Difficulties**
 
@@ -45,3 +45,44 @@ As a tester, you are supposed to do many things apart from validating the softwa
    *You can read this [article](https://www.softwaretestinghelp.com/tester-and-developer-communication/) to learn more*
 
 6. **Keep the Passion Alive**   :) 
+
+
+#### Traits of a Good Software Tester
+
+- **Explorers and Creative** - not afraid to venture into unknown situations and can think up creative and even off-the-wall approaches to find bugs
+- **Troubleshooters** - can figure out why something doesn't work
+- **Relentless** - they will keep on trying
+- **(Mellowed) perfectionists** - strives for perfection, but they know when it becomes unattainable and they're okay with getting as close as they can
+- **Exercise good judgment** - makes decisions about what to test, how long will it take and if the problem they're looking at is really a bug
+- **Tactful and diplomatic** - a software tester is the bearer of bad news for the programmers, a good one knows how to professionally work with programmers.
+- **Persuasive** - can demonstrate and give a clear point on why the bug needs to be fixed
+
+As a software tester you should:
+
+- Be thorough 
+- Use your best judgment
+- Be reasonable
+
+
+
+#### Skills of a Good Software Tester
+
+- **Fast learning** - can simplify the task and execute quickly understand the requirements and the purpose of the software and can cope well with changes
+- **Ability to meet deadlines** - can efficiently plan their work in a way that will enable them to be on time with their tasks.
+- **User-oriented perspective** - should clearly understand who the end-user is, what purpose the product serves, and how it will be useful to the customer.
+- **Communication and collaboration skills** - software testers constantly interact with project team members so having a good communication and teamwork skills is essential.
+- **Curiosity** - software testers need to ask meaningful questions about the quality of the product that will yield more information and help perform testing effectively.
+- **Self-organized with no monitoring required** - knows how to prioritize and estimate task execution without any assistance. Seniors try to modify their working style to match the processes.
+- **Communication tactics to work closely with a development team.** Senior QA engineers often have to collaborate with developers: from reproducing the reported issue and emphasizing the fix for critical bugs to understanding how the bug has been fixed.
+
+
+
+#### Responsibilities of a Software Tester
+
+- **Daily status reports** - must inform the leads about the testing activities performed via daily status reports.
+- **Detailed defect reports** - which requires being skilled in how a specific AUT (application under test) works.
+- **Listing improvement areas** - they are expected to have ideas on ways to improve the product’s usability.
+- **Test cases documentation** - writes test cases on their own.
+- **Requirement analysis** - understanding the requirements provided by a customer and relevant domain of work
+- **Test effort estimation** - always evaluates the efforts required to complete the task efficiently.
+- **Contributing to test planning, designing, and estimation** - Senior QA engineers, being more experienced, are responsible for providing inputs on high-level test scenarios, challenges, risks, resources, etc., during test planning meetings. And should also help in test designing and structure high-level test scenarios into medium-level test cases. Based on their diverse experience, senior QA engineers are capable of providing the most accurate test estimates.
