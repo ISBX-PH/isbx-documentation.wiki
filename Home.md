@@ -127,6 +127,10 @@ There's another section where ticket can reside is the backlog. Where these are 
 
 ## Software Testing
 > Software testing is a critical job. With the size of and complexity of today's software, it's imperative that software testing be performed professionally and effectively.
+
+### Software Tester
+> A [software tester](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Tester) is the **customer's eye**, they get to speak for the customer and must seek perfection
+
 ### Testing Levels
 
 |            |   __Unit__  | __Integration__ |    __E2E__    |
