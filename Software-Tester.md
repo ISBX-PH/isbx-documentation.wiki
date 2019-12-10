@@ -1,4 +1,4 @@
-#### Software Tester's Goal
+## Software Tester's Goal
 
 As a tester, you are supposed to do many things apart from validating the software's features and looking into the product to find bugs. As a tester supposed to do the following:
 
@@ -48,7 +48,7 @@ As a tester, you are supposed to do many things apart from validating the softwa
 ---
 
 
-#### Traits of a Good Software Tester
+## Traits of a Good Software Tester
 
 - **Explorers and Creative** - not afraid to venture into unknown situations and can think up creative and even off-the-wall approaches to find bugs
 - **Troubleshooters** - can figure out why something doesn't work
@@ -66,7 +66,7 @@ As a software tester you should:
 ---
 
 
-#### Skills of a Good Software Tester
+## Skills of a Good Software Tester
 
 - **Fast learning** - can simplify the task and execute quickly understand the requirements and the purpose of the software and can cope well with changes
 - **Ability to meet deadlines** - can efficiently plan their work in a way that will enable them to be on time with their tasks.
@@ -78,7 +78,7 @@ As a software tester you should:
 ---
 
 
-#### Responsibilities of a Software Tester
+## Responsibilities of a Software Tester
 
 - **Daily status reports** - must inform the leads about the testing activities performed via daily status reports.
 - **Detailed defect reports** - which requires being skilled in how a specific AUT (application under test) works.
@@ -87,3 +87,9 @@ As a software tester you should:
 - **Requirement analysis** - understanding the requirements provided by a customer and relevant domain of work
 - **Test effort estimation** - always evaluates the efforts required to complete the task efficiently.
 - **Contributing to test planning, designing, and estimation** - Senior QA engineers, being more experienced, are responsible for providing inputs on high-level test scenarios, challenges, risks, resources, etc., during test planning meetings. And should also help in test designing and structure high-level test scenarios into medium-level test cases. Based on their diverse experience, senior QA engineers are capable of providing the most accurate test estimates.
+---
+
+##### Sources:
+- Software Tester and Traits - Chapter 1 of Software Testing (Second Edition) by Ron Patton
+- Software Tester's Goals - [Top 7 Major Goals Of A Software Tester – Are You A “Made” Tester Or “Chosen” One?](https://www.softwaretestinghelp.com/goals-of-a-software-tester/)
+- Skills of a Good Software Tester - [Manual QA Engineer Skills](https://www.altexsoft.com/blog/engineering/qa-engineering-roles-skills-tools-and-responsibilities-within-a-testing-team/)
