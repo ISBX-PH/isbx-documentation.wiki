@@ -1,6 +1,6 @@
 In this page:
-* [When Do Bugs Occur?](#When-Do-Bugs-Occur?)
-* [Why Do Bugs Occur?](#Why-Do-Bugs-Occur?)
+* [When Do Bugs Occur?](#When-Do-Bugs-Occur)
+* [Why Do Bugs Occur?](#Why-Do-Bugs-Occur)
 * [Cost of Bugs](#Cost-of-Bugs)
 
 ---
@@ -62,4 +62,4 @@ Here are **some** of the reasons why bugs occur in a software:
 - Software Bugs and why they occur- Chapter 1 of Software Testing (Second Edition) by Ron Patton
 - Other reasons (why do bugs occur) - [Why Does Software Have Bugs](https://testfort.com/blog/8-factors-that-cause-software-bugs)
 - Cost of Bugs - [Seven Principles Of Software Testing](https://www.softwaretestinghelp.com/7-principles-of-software-testing/)
-- Cost of Bugs,  Figure 1. Defect fix cost - [Seven Principles Of Software Testing](
+- Cost of Bugs,  Figure 1. Defect fix cost - [Seven Principles Of Software Testing](https://www.softwaretestinghelp.com/7-principles-of-software-testing/)
