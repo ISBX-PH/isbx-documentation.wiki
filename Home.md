@@ -136,28 +136,6 @@ There's another section where ticket can reside is the backlog. Where these are 
 
 ### Types of Testing
 > Here are some of the most common [types of testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Types-Of-Testing)
-#### Functional Testing
-* Unit Testing
-* Integration Testing
-* System Testing
-* Sanity Testing
-* Smoke Testing
-* Graphical User Interface (GUI) Testing
-* Regression Testing
-* Beta Testing
-* User Acceptance Testing (UAT)
-* Exploratory Testing
-* Spot Testing
-* End-To-End Testing
-#### Non-Functional Testing
-* Performance Testing
-* Load Testing
-* Stress Testing
-* Security Testing
-* Compatibility Testing
-* Install/Uninstall Testing
-* Usability Testing
-
 
 ### Testing Levels
 
