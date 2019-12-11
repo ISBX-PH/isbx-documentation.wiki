@@ -134,6 +134,31 @@ There's another section where ticket can reside is the backlog. Where these are 
 ### Software Bugs
 > A [software bug](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Bug) is an error, flaw or fault in a computer program or system that causes it to produce an incorrect or unexpected result, or to behave in unintended ways.
 
+### Types of Testing
+> Here are some of the most common [types of testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Manual-Testing)
+#### Functional Testing
+* Unit Testing
+* Integration Testing
+* System Testing
+* Sanity Testing
+* Smoke Testing
+* Graphical User Interface (GUI) Testing
+* Regression Testing
+* Beta Testing
+* User Acceptance Testing (UAT)
+* Exploratory Testing
+* Spot Testing
+* End-To-End Testing
+#### Non-Functional Testing
+* Performance Testing
+* Load Testing
+* Stress Testing
+* Security Testing
+* Compatibility Testing
+* Install/Uninstall Testing
+* Usability Testing
+
+
 ### Testing Levels
 
 |            |   __Unit__  | __Integration__ |    __E2E__    |
@@ -150,13 +175,6 @@ Explanation:
 ### Testing Methods
 #### Manual Testing
 #### Automated Testing
-
-### Testing Kinds
-#### Bug Verification
-#### Spot Checking
-#### Smoke/Sanity Testing
-#### Full Regression Testing
-#### Exploratory Testing
 
 
 -----
