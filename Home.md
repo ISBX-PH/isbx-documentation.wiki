@@ -135,7 +135,7 @@ There's another section where ticket can reside is the backlog. Where these are 
 > A [software bug](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Bug) is an error, flaw or fault in a computer program or system that causes it to produce an incorrect or unexpected result, or to behave in unintended ways.
 
 ### Types of Testing
-> Here are some of the most common [types of testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Manual-Testing)
+> Here are some of the most common [types of testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Types-Of-Testing)
 #### Functional Testing
 * Unit Testing
 * Integration Testing
