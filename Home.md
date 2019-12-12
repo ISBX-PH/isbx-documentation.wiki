@@ -137,6 +137,8 @@ There's another section where ticket can reside is the backlog. Where these are 
 ### Types of Testing
 > Here are some of the most common [types of testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Types-Of-Testing)
 
+> [White Box and Black Box Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Types-Of-Testing)
+
 ### Testing Levels
 
 |            |   __Unit__  | __Integration__ |    __E2E__    |
