@@ -122,7 +122,7 @@ In this page:
 - **Install/Uninstall Testing**
   - Done ion full, partial or upgrade install/uninstall processes on different operating system under different hardware or software environment.
 
-- **Usability Testing**
+- **[Usability Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Usability-Testing)**
   - Checks the user-friendliness.
 
 There are more types of testing than you can use. Visit this [page](https://www.softwaretestinghelp.com/types-of-software-testing/) to know more.
