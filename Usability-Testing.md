@@ -52,8 +52,36 @@ In this page:
       * Are the same terms or feature names used throughout the software?
       * Example:
           > Is _Find_ always called _Find_ or is it sometimes called _Search_?
+   * Audience
+      * Does the software consistently talk to the same audience level? 
+      * Example:
+         > A fun greeting card program with colorful UI should not display technical error messages
+   * Placement of buttons such as OK and Cancel
+      * Keyboard equivalents to onscreen buttons and button placements should be consistent.
+      * Example:
+         > Esc will do a cancel and Enter will do an OK
+         > OK button in Windows is always on top or left and Cancel on the right or bottom.
+* **Flexible**
+   * Users like choices that will allow them to select what they want to do and how they want to do it. 
+   * Example:
+         > Windows calculator has two different views - Scientific and Standard.
+* **Comfortable**
+   * A comfortable to use software should not get in the way or make it difficult for a user to do his work.
+        * _Appropriateness_ - it should look and feel proper for what it's doing and who it's for
+        * _Error handling_ - it should warn users before a critical operation and allow them to restore data lost because of a mistake.
+        * _Performance_ - if an operation is slow, it should at least show the user that it is still working and hasn't frozen.
 
+* **Correct**
+   * Software's UI should do what it's suppose to do.
+   * Other areas that you have to pay attention to when testing correctness:
+      * _Marketing differences_ - Are there missing functions, or functions that perform operations different from what the marketing material says?
+      * _Language and spelling_
+      * _Bad Media_ - any supporting icons, images, sounds or videos.
+      * _WYSIWYG (What you see is what you get)_ - what the UI displays should be what you have.
+* **Useful**
+    * The software features added should contribute to its value.
 ---
 
 Sources:
 * Usability Testing - [What is Usability Testing? UX(User Experience) Testing Example](https://www.guru99.com/usability-testing-tutorial.html)
+* User Interface Testing - Chapter 11 of Software Testing (Second Edition) by Ron Patton
