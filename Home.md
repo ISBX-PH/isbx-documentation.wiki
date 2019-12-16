@@ -152,6 +152,8 @@ __Bitbucket Pipelines__:
 * **CONS**: Slow, and cannot run emulators.
 
 Most of the Mobile Projects uses Jenkins due to its power/control, but for other simpler projects, Bitbucket Pipelines would suffice.
+
+
 -----
 
 ## Software Testing
