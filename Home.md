@@ -91,11 +91,6 @@ Sometimes the comps and wireframes are updated. But the most updated requirement
 During the development phrase, the server team usually provides an API documentation, either manually (using Google Docs) or automated (through the 3rd party libraries. They sometimes produce also Server/AWS documentations which contains the different servers, their configurations, and connections with each other. Meanwhile the test cases are also available to the developers. These documents serves as a reference and guide for the developers.
 
 
-#### Android Requirements
-
-Additionally for Android, recently they are mostly using Model-View-ViewModel approach. With heavy influence with Clean Code.
-
-
 ### Change Management
 
 Requirements are divided into smaller requirements to be distributed to the team. To manage all these requirements Jira is used. These requirements are called tickets in Jira, and there are four column where each tickets go through (much like the Kanban System):
@@ -111,8 +106,15 @@ There's another section where ticket can reside is the backlog. Where these are 
 
 -----
 
-## Development
+## Design
+### Android
 
+Additionally for Android, recently they are mostly using Model-View-ViewModel approach. With heavy influence with Clean Code.
+
+
+-----
+
+## Development
 ### Git Flow
 
 Typically there are four types of branches:
