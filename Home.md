@@ -143,6 +143,10 @@ There's another section where ticket can reside is the backlog. Where these are 
 
 > [White Box and Black Box Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/White-Box-and-White-Box-Testing)
 
+### Planning Your Test Effort
+* [Test Planning](https://github.com/ISBX-PH/isbx-documentation/wiki/Test-Planning)
+* [Writing and Tracking Test Cases](https://github.com/ISBX-PH/isbx-documentation/wiki/Writing-and-Tracking-Test-Cases)
+
 ### Testing Levels
 
 |            |   __Unit__  | __Integration__ |    __E2E__    |
