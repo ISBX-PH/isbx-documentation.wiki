@@ -96,7 +96,7 @@ During the development phrase, the server team usually provides an API documenta
 Additionally for Android, recently they are mostly using Model-View-ViewModel approach. With heavy influence with Clean Code.
 
 
-### Requirements Management
+### Change Management
 
 Requirements are divided into smaller requirements to be distributed to the team. To manage all these requirements Jira is used. These requirements are called tickets in Jira, and there are four column where each tickets go through (much like the Kanban System):
 
