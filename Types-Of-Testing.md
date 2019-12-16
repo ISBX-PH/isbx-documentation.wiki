@@ -80,7 +80,7 @@ In this page:
   - Performed by the client.
   - Verifies whether the end to end flow of the system matches the business requirements and caters the needs of the end-user.
 
-- **Exploratory Testing**
+- **[Exploratory Testing](https://docs.google.com/spreadsheets/d/1on0JQAGPa5B-daGO5_g9lCXXvJkWyb5UrIhdZUWpE04/edit#gid=0)**
   - Informal testing performed by testing team.
   - Performed without documentation and test cases.
   - Its objective is to explore the application and look for defects that exist in the application.
