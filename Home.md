@@ -158,7 +158,7 @@ Most of the Mobile Projects uses Jenkins due to its power/control, but for other
 
 -----
 
-## Software Testing
+## Testing
 > Software testing is a critical job. With the size and complexity of today's software, it's imperative that software testing be performed professionally and effectively.
 
 ### Software Tester
