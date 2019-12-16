@@ -53,20 +53,6 @@ The overall software development process is divided into iterations, usually 1-2
 The project manager, gives high-level goals for each iterations. And the project lead checks, manages, and coordinates with the different platform teams like Server API, and keeping all of the platforms in the same page. The platform leads will then chop the high-level goals into small bits and pass into the junior developers.
 
 
-### Git Flow
-
-Typically there are four types of branches:
-
-* `master` - Code that matches the production.
-* `develop` - Code that is still under development.
-* `feature/` - An individual feature.
-* `hotfix/` - Usually bug fixes.
-
-When developing a new feature, the Developers/QAs will branch out from the `develop` branch. And make commits to that separate branch. For its naming conventions, please check: [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions). Once they are finished with their feature (or bugfix), they'll make a Pull Request to the `develop` branch using this guideline: [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist).
-
-The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Sometimes after a pull request been merged, merge conflict arises, for that use this guide: [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
-
-
 -----
 
 ## Requirements
@@ -125,6 +111,49 @@ There's another section where ticket can reside is the backlog. Where these are 
 
 -----
 
+## Development
+
+### Git Flow
+
+Typically there are four types of branches:
+
+* `master` - Code that matches the production.
+* `develop` - Code that is still under development.
+* `feature/` - An individual feature.
+* `hotfix/` - Usually bug fixes.
+
+When developing a new feature, the Developers/QAs will branch out from the `develop` branch. And make commits to that separate branch. For its naming conventions, please check: [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions). Once they are finished with their feature (or bugfix), they'll make a Pull Request to the `develop` branch using this guideline: [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist).
+
+The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Sometimes after a pull request been merged, merge conflict arises, for that use this guide: [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
+
+### CI/CD
+
+To automate the developer and QA process, CI/CD is implemented. The continuous integration (known as CI), is responsible for automatically testing the pushed codes. It does various tests like building, linting, testing (unit, integration, e2e). 
+
+While the continuous deployment (known as CD), is responsible for sending out builds. It can be deployed to multiple platforms like Google Drive, Beta, App Distribution and more. On some projects they have snapshots where after merging a code to the main branch, it will automatically send QA a build for immediate testing.
+
+Two CI/CD solutions are available:
+
+__Jenkins__:
+
+* **PRO**: Since it is hosted locally, you have complete control of the machine.
+* **PRO**: In turn, can test Mobile Emulators.
+* **PRO**: Runs fast unlike Docker-based solutions.
+* **CONS**: Highly dependent on the internet connection.
+* **CONS**: Can be affected by power interruptions.
+* **CONS**: Hard to access outside the office.
+* **CONS**: Has a learning curve configuring it.
+
+__Bitbucket Pipelines__:
+
+* **PRO**: Not affected by internet and power issues.
+* **PRO**: Can be accessed publicly.
+* **PRO**: Simple configuration
+* **CONS**: Slow, and cannot run emulators.
+
+Most of the Mobile Projects uses Jenkins due to its power/control, but for other simpler projects, Bitbucket Pipelines would suffice.
+-----
+
 ## Software Testing
 > Software testing is a critical job. With the size and complexity of today's software, it's imperative that software testing be performed professionally and effectively.
 
@@ -164,33 +193,3 @@ Explanation:
 ### Testing Methods
 #### Manual Testing
 #### Automated Testing
-
-
------
-
-## CI/CD
-
-To automate the developer and QA process, CI/CD is implemented. The continuous integration (known as CI), is responsible for automatically testing the pushed codes. It does various tests like building, linting, testing (unit, integration, e2e). 
-
-While the continuous deployment (known as CD), is responsible for sending out builds. It can be deployed to multiple platforms like Google Drive, Beta, App Distribution and more. On some projects they have snapshots where after merging a code to the main branch, it will automatically send QA a build for immediate testing.
-
-Two CI/CD solutions are available:
-
-__Jenkins__:
-
-* **PRO**: Since it is hosted locally, you have complete control of the machine.
-* **PRO**: In turn, can test Mobile Emulators.
-* **PRO**: Runs fast unlike Docker-based solutions.
-* **CONS**: Highly dependent on the internet connection.
-* **CONS**: Can be affected by power interruptions.
-* **CONS**: Hard to access outside the office.
-* **CONS**: Has a learning curve configuring it.
-
-__Bitbucket Pipelines__:
-
-* **PRO**: Not affected by internet and power issues.
-* **PRO**: Can be accessed publicly.
-* **PRO**: Simple configuration
-* **CONS**: Slow, and cannot run emulators.
-
-Most of the Mobile Projects uses Jenkins due to its power/control, but for other simpler projects, Bitbucket Pipelines would suffice.
