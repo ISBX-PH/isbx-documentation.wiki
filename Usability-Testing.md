@@ -49,6 +49,9 @@ In this page:
       * Example:
           > In Windows, pressing F1 should always get you help.
    * Terminology and Naming
+      * Are the same terms or feature names used throughout the software?
+      * Example:
+          > Is _Find_ always called _Find_ or is it sometimes called _Search_?
 
 ---
 
