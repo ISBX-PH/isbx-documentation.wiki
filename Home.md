@@ -1,15 +1,6 @@
-# ISBX Development Process
------
+# ISBX Process
+--------------
 
-
-## Agile Software Development
-
-The overall software development process is divided into iterations, usually 1-2 weeks. And usually at the end of each iterations the teams submit their builds for review. In a daily basis, usually in the morning each of the members of the team announces: What they did, what they are doing, and for any impediments they encounter.
-
-The project manager, gives high-level goals for each iterations. And the project lead checks, manages, and coordinates with the different platform teams like Server API, and keeping all of the platforms in the same page. The platform leads will then chop the high-level goals into small bits and pass into the junior developers.
-
-
------
 
 ## Requirements
 ### Business Requirements
