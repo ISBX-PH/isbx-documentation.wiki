@@ -1,66 +1,6 @@
 # ISBX Process
 --------------
 
-
-## Requirements
-### Business Requirements
-
-#### Initial Requirements
-
-The project starts when a client contacts the company or the company makes a software proposal to the client. During this time the client tells to the project manager his visions about the project. And usually two artifacts are made:
-
-* __Wireframes__ - Usually made using SketchApp. It contains the behavior of the app or the websites.
-* __Comps (or compilation)__ - Usually made recently using SketchApp. It contains what the app or the website looks like.
-
-Once both the client and the project manager agrees on the specifications, they go now with the estimation. Usually, the project manager a project lead to make an estimate for the project. Once the wireframes, comps, and estimates are ready, then the statement of work is signed and the project now starts.
-
-The first meeting would be called the kick-off meeting where every team member would see each other, optionally including the client. And also provide the initial requirements of the project. During the early phases of the project normally:
-
-* __Engineering Department__ - Setup project, including CI/CD systems.
-* __QA Department__ - Create test cases, [Automation Setup](https://github.com/ISBX-PH/isbx-documentation/wiki/Automation-Setup)
-
-This may include also onboarding new Developers/QAs in their [First Day @ Work](https://github.com/ISBX-PH/isbx-documentation/wiki/First-Day-@-Work)
-
-
-#### On-Going Requirements
-
-And as the project continues, the requirements evolves also:
-
-* Every design decisions made during the development of the software.
-* Every unforeseen edge cases and recommended and agreed behavior.
-* Every modifications made by the client and project manager during review.
-
-Sometimes the comps and wireframes are updated. But the most updated requirements are in the QA's Test Cases.
-
-
-### Technical Requirements
-
-During the development phrase, the server team usually provides an API documentation, either manually (using Google Docs) or automated (through the 3rd party libraries. They sometimes produce also Server/AWS documentations which contains the different servers, their configurations, and connections with each other. Meanwhile the test cases are also available to the developers. These documents serves as a reference and guide for the developers.
-
-
-### Change Management
-
-Requirements are divided into smaller requirements to be distributed to the team. To manage all these requirements Jira is used. These requirements are called tickets in Jira, and there are four column where each tickets go through (much like the Kanban System):
-
-* __To Do__. Tickets that are not yet started by is included in the current iteration.
-* __Development__. Ticket is currently being worked upon.
-* __Code Review__. Work is being reviewed by a senior.
-* __QA__. Ticket is ready or currently being tested by the QA.
-* __Done__. Ticket is verified to be working.
-
-There's another section where ticket can reside is the backlog. Where these are tickets that are planned to be worked but not yet on the current iteration.
-
-
------
-
-## Design
-### Android
-
-Additionally for Android, recently they are mostly using Model-View-ViewModel approach. With heavy influence with Clean Code.
-
-
------
-
 ## Development
 ### Git Flow
 
@@ -74,33 +14,6 @@ Typically there are four types of branches:
 When developing a new feature, the Developers/QAs will branch out from the `develop` branch. And make commits to that separate branch. For its naming conventions, please check: [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions). Once they are finished with their feature (or bugfix), they'll make a Pull Request to the `develop` branch using this guideline: [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist).
 
 The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Sometimes after a pull request been merged, merge conflict arises, for that use this guide: [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
-
-### CI/CD
-
-To automate the developer and QA process, CI/CD is implemented. The continuous integration (known as CI), is responsible for automatically testing the pushed codes. It does various tests like building, linting, testing (unit, integration, e2e). 
-
-While the continuous deployment (known as CD), is responsible for sending out builds. It can be deployed to multiple platforms like Google Drive, Beta, App Distribution and more. On some projects they have snapshots where after merging a code to the main branch, it will automatically send QA a build for immediate testing.
-
-Two CI/CD solutions are available:
-
-__Jenkins__:
-
-* **PRO**: Since it is hosted locally, you have complete control of the machine.
-* **PRO**: In turn, can test Mobile Emulators.
-* **PRO**: Runs fast unlike Docker-based solutions.
-* **CONS**: Highly dependent on the internet connection.
-* **CONS**: Can be affected by power interruptions.
-* **CONS**: Hard to access outside the office.
-* **CONS**: Has a learning curve configuring it.
-
-__Bitbucket Pipelines__:
-
-* **PRO**: Not affected by internet and power issues.
-* **PRO**: Can be accessed publicly.
-* **PRO**: Simple configuration
-* **CONS**: Slow, and cannot run emulators.
-
-Most of the Mobile Projects uses Jenkins due to its power/control, but for other simpler projects, Bitbucket Pipelines would suffice.
 
 
 -----
