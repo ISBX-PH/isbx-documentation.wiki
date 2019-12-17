@@ -1,7 +1,16 @@
 # ISBX Process
 --------------
 
+
+-----
+
+## To Do
+
+
+-----
+
 ## Development
+
 ### Git Flow
 
 Typically there are four types of branches:
@@ -15,10 +24,15 @@ When developing a new feature, the Developers/QAs will branch out from the `deve
 
 The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Sometimes after a pull request been merged, merge conflict arises, for that use this guide: [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
 
+-----
+
+## Code Review
+
 
 -----
 
-## Testing
+## Quality Assurance
+
 > Software testing is a critical job. With the size and complexity of today's software, it's imperative that software testing be performed professionally and effectively.
 
 ### Software Tester
@@ -57,3 +71,8 @@ Explanation:
 ### Testing Methods
 #### Manual Testing
 #### Automated Testing
+
+
+-----
+
+## Done
