@@ -1,4 +1,4 @@
-# ISBX Process
+# ISBX Workflow
 
 
 -----
