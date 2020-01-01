@@ -31,27 +31,26 @@ The platform lead will then review their work using this guideline also: [Code R
 
 ## Quality Assurance
 
-> Software testing is a critical job. With the size and complexity of today's software, it's imperative that software testing be performed professionally and effectively.
+### What does a [QA](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Tester) Do?
+* During Development
+   - Requirements Gathering
+   - [Test Planning](https://github.com/ISBX-PH/isbx-documentation/wiki/Test-Planning)
+* After Code Review (Build Released)
+   - Smoke Test
+   - Feature Verification
+* During Testing
+   -  [Types of Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Types-Of-Testing), [White Box and Black Box Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/White-Box-and-White-Box-Testing)
+   - [Reporting a bug](https://github.com/ISBX-PH/isbx-documentation/wiki/Creating-Tickets)
+   - [Retesting a ticket](https://github.com/ISBX-PH/isbx-documentation/wiki/Ticket-Testing)
+   
 
-### Software Tester
-> A [software tester](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Tester) is the **customer's eye**, they get to speak for the customer and must seek perfection
-
-### Software Bugs
-> A [software bug](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Bug) is an error, flaw or fault in a computer program or system that causes it to produce an incorrect or unexpected result, or to behave in unintended ways.
-
-* [Reporting a bug](https://github.com/ISBX-PH/isbx-documentation/wiki/Creating-Tickets)
-* [Retesting a ticket](https://github.com/ISBX-PH/isbx-documentation/wiki/Ticket-Testing)
 
 
-### Types of Testing
-> Here are some of the most common [types of testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Types-Of-Testing)
 
-* [White Box and Black Box Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/White-Box-and-White-Box-Testing)
 
-### Planning Your Test Effort
-> 
-* [Test Planning](https://github.com/ISBX-PH/isbx-documentation/wiki/Test-Planning)
-* [Writing and Tracking Test Cases](https://github.com/ISBX-PH/isbx-documentation/wiki/Writing-and-Tracking-Test-Cases)
+
+
+
 
 ### Testing Levels
 
