@@ -34,10 +34,10 @@ The platform lead will then review their work using this guideline also: [Code R
 * Know the Basics 
   * Quality Assurance and Software Testing: What's the Difference?
   * [Software Quality Assurance and Software Testers](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester)
-      * Goals
-      * Traits
-      * Skills
-      * Responsibilities
+      * [Goals](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester#Software-Testers-Goal)
+      * [Traits](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester#Traits-of-a-Good-Software-Tester)
+      * [Skills](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester#Skills-of-a-Good-Software-Tester)
+      * [Responsibilities](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester#Responsibilities-of-a-Software-Tester)
   * [Software Bugs](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Bug)
   * [Types of Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Types-of-Testing)
      * [White Box and Black Box Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-White-Box-and-Black-Box-Testing)
