@@ -5,10 +5,33 @@
 
 ## To Do
 
+### Read the Ticket
+
+Most of the time, the ticket includes the "Reproduction Steps" and also the conditions about the bug like:
+
+* Pre-existing conditions
+* App Version Occurred
+* Account Used
+* Phones Used
+* Server Used Against
+
+### Verify the Issue
+
+Sometimes the bug only exists in a very specific conditions, and should not be disclosed as fixed if it was only working on the emulator.
+
+NOTE: If the issue was indeed fixed, assign the Jira ticket to your Lead, and move the ticket into "Code Review"
+
+### Analyze the Issue
+
+If the issue was indeed can be reproduced, make a quick assessment what was the source of the bug. Sometimes the bug is a server-sided bug and needed to be fixed on the server-side. Also we need to do a quick assessment what would it take to fix the issue if whether it is a simple one, or needs more time (like refactoring). If it may need large amounts of time, your Lead must be notified with it.
 
 -----
 
 ## Development
+
+### Make a new Branch
+
+If you'll start with the fix, go to your code and switch to the develop branch and update it. Once it is updated, branch out from it using the Branch Naming Convention.
 
 __Git Flow__. Typically there are four types of branches:
 
@@ -20,6 +43,27 @@ __Git Flow__. Typically there are four types of branches:
 When developing a new feature, the Developers/QAs will branch out from the `develop` branch. And make commits to that separate branch. For its naming conventions, please check: [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions). Once they are finished with their feature (or bugfix), they'll make a Pull Request to the `develop` branch using this guideline: [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist).
 
 The platform lead will then review their work using this guideline also: [Code Review Guidelines](https://github.com/ISBX-PH/isbx-documentation/wiki/Code-Review-Guidelines) and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back to the junior developers. Sometimes after a pull request been merged, merge conflict arises, for that use this guide: [Resolving Merge Conflicts](https://github.com/ISBX-PH/isbx-documentation/wiki/Resolving-Merge-Conflicts)
+
+
+### Make Your Fixes
+
+While you are making fixing on the newly created branch, do this in a regular interval:
+
+* Commit and Push your codes
+* Log your work
+
+
+### Verify Your Fixes
+
+Make a quick run if your fixes is actually working:
+
+* Make sure it builds (if it has a CI server, make sure it builds)
+* Make sure codes if properly formatted (Organize Imports, Format Codes, Remove Debug Codes)
+* Make sure it didn't break other features
+
+### Make a Pull Request
+
+Please do the Pull Request Checklist first before making a Pull Request.
 
 
 -----
