@@ -12,7 +12,7 @@ Gather requirements as much as possible, gather what is, and what wanted to happ
 * Understand what wanted to happen. (Ex: Button clicks, Field Inputs, What to Display, etc.)
 * Understand what are the acceptable criteria. (Ex: Constraints, Conditions, Limits, etc.)
 
-If the requirements are unclear (or cannot be reproduced), communicate from the creator of the ticket for more clarifications. Other sources for requirements could be (but not limited to):
+If the requirements are unclear (or cannot be reproduced), communicate from the creator of the ticket (or team) for more clarifications. Other sources for requirements could be (but not limited to):
 
 * From the Jira Ticket itself
 * From the Wireframes & Comps
