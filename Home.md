@@ -3,7 +3,7 @@
 
 -----
 
-## To Do _(Upon receiving the ticket...)_
+## To Do _(upon receiving the ticket...)_
 
 ### Read the Ticket
 
@@ -27,7 +27,7 @@ If the issue was indeed can be reproduced, make a quick assessment what was the 
 
 -----
 
-## Development
+## Development _(upon starting the work...)_
 
 ### Make a new Branch
 
@@ -68,12 +68,12 @@ Please do the Pull Request Checklist first before making a Pull Request.
 
 -----
 
-## Code Review _(When you're done...)_
+## Code Review _(upon finishing your work...)_
 
 
 -----
 
-## Quality Assurance _(After the PR is approved...)_
+## Quality Assurance _(upon the PR is approved...)_
 
 * Know the Basics 
   * [Quality Assurance and Software Testing: What's the Difference?](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-And-Testing)
@@ -134,4 +134,4 @@ Explanation:
 
 -----
 
-## Done _(After the ticket is verified...)_
+## Done _(upon the ticket is verified...)_
