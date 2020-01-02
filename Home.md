@@ -31,7 +31,6 @@ The platform lead will then review their work using this guideline also: [Code R
 
 ## Quality Assurance
 
-# Quality Assurance
 * Know the Basics 
   * Quality Assurance and Software Testing: What's the Difference?
   * [Software Quality Assurance and Software Testers](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Tester)
