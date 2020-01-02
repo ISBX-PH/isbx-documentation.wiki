@@ -3,7 +3,7 @@
 
 -----
 
-## To Do
+## To Do _(Upon receiving the ticket...)_
 
 ### Read the Ticket
 
@@ -68,12 +68,12 @@ Please do the Pull Request Checklist first before making a Pull Request.
 
 -----
 
-## Code Review
+## Code Review _(When you're done...)_
 
 
 -----
 
-## Quality Assurance
+## Quality Assurance _(After the PR is approved...)_
 
 * Know the Basics 
   * [Quality Assurance and Software Testing: What's the Difference?](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-And-Testing)
@@ -134,4 +134,4 @@ Explanation:
 
 -----
 
-## Done
+## Done _(After the ticket is verified...)_
