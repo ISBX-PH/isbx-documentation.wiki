@@ -33,28 +33,28 @@ The platform lead will then review their work using this guideline also: [Code R
 
 * Know the Basics 
   * Quality Assurance and Software Testing: What's the Difference?
-  * [Software Quality Assurance and Software Testers](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Tester)
+  * [Software Quality Assurance and Software Testers](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester)
       * Goals
       * Traits
       * Skills
       * Responsibilities
-  * [Software Bugs](https://github.com/ISBX-PH/isbx-documentation/wiki/Software-Bug)
-  * [Types of Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Types-of-Testing)
-     * [White Box and Black Box Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/White-Box-and-Black-Box-Testing)
-     * [Usability Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Usability-Testing)
+  * [Software Bugs](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Bug)
+  * [Types of Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Types-of-Testing)
+     * [White Box and Black Box Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-White-Box-and-Black-Box-Testing)
+     * [Usability Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Usability-Testing)
 
 
 * Know the Process
   * Gather Requirements
-  * [Test Planning](https://github.com/ISBX-PH/isbx-documentation/wiki/Test-Planning)
-  * [Create Initial Test Cases](https://github.com/ISBX-PH/isbx-documentation/wiki/Creating-Test-Cases)
-    * [Tool](https://github.com/ISBX-PH/isbx-documentation/wiki/TestRail)
+  * [Test Planning](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Test-Planning)
+  * [Create Initial Test Cases](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Creating-Test-Cases)
+    * [Tool](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-TestRail)
   * Testing
-    * [Install App (mobile)](https://github.com/ISBX-PH/isbx-documentation/wiki/Install-App-Using-Beta)
+    * [Install App (mobile)](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Install-App-Using-Beta)
     * Exploratory Testing
-    * [Report Found Bugs](https://github.com/ISBX-PH/isbx-documentation/wiki/Creating-Tickets)
+    * [Report Found Bugs](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Creating-Tickets)
     * Verify Fixes/New Features
-       * [Verify Fixes](https://github.com/ISBX-PH/isbx-documentation/wiki/Ticket-Testing)
+       * [Verify Fixes](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Ticket-Testing)
        * Regression Test
 
 * [EOD Report](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-End-of-Day-Report)
