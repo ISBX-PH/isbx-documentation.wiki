@@ -1,46 +1,45 @@
 In this page:
-* [Software Tester's Goal](#Software-Testers-Goal)
-* [Traits of a Good Software Tester](#Traits-of-a-Good-Software-Tester)
-* [Skills of a Good Software Tester](#Skills-of-a-Good-Software-Tester)
-* [Responsibilities of a Software Tester](#Responsibilities-of-a-Software-Tester)
+* [Software QA Tester's Goal](#QA-Testers-Goal)
+* [Traits of a Good Software QA Tester](#Traits-of-a-Good-QA-Tester)
+* [Skills of a Good Software QA Tester](#Skills-of-a-Good-QA-Tester)
+* [Responsibilities of a Software Tester](#Responsibilities-of-a-QA-Tester)
 ---
 ---
 
-## Software Tester's Goal
+## QA Tester's Goal
 
-As a tester, you are supposed to do many things apart from validating the software's features and looking into the product to find bugs. A tester is also supposed to do the following:
+As a QA tester, you are supposed to do many things apart from validating the software's features and looking into the product to find bugs. You are also supposed to do the following:
 
 - **Find Bugs**
-   - This is the primary goal of any tester.
    - This goal should not be limited to "finding bugs", it should be expanded to effective reporting, defining severity and urgency and communicating them to the developers.
 
      > Never feel that you have observed/reported all bugs. 
      >
-     > When a tester applies *knowledge* and *experience*, the web if bugs becomes easily visible and sometimes, the root cause too. 
+     > When a QA tester applies *knowledge* and *experience*, the web if bugs becomes easily visible and sometimes, the root cause too. 
 
 - **Prevent Bugs**
-   - As a tester, when you see a bug, understand the pattern, developer's mindset and product's behavior. Most of the time, the same type of bug could happen in different projects or different parts of applications because of the following:
+   - When you see a bug, understand the pattern, developer's mindset and product's behavior. Most of the time, the same type of bug could happen in different projects or different parts of applications because of the following:
      - Same developer have developed it;
      - Same logic was used or applied; and
      - The system/s was/were intended to behave in a similar manner.
      Therefore, once a bug is found, look for other possible places where a related bug can exist, report them and support the developer to make changes at all relevant places.
 
 - **Assess the Quality of Product**
-   - The main goal of a software tester is to assess the quality of product and to provide the real picture to the stakeholders.
+   - Assess the quality of product and to provide the real picture to the stakeholders.
 
      > Most of the time, the management is more interested in knowing **whether the product is deliverable or not** than knowing the number of bugs you had reported.
 
    *You can read this [article](https://www.softwaretestinghelp.com/what-is-software-testing-all-about/) to learn more.*
 
 - **Provide Suggestions**
-   - As a tester, you should be ready to provide suggestions to make the product more efficient, user-friend and overall business ready. To do that, you might need to:
+   - You should be ready to provide suggestions to make the product more efficient, user-friend and overall business ready. To do that, you might need to:
    - Explore other products:
      - Understand why they are popular (if they are popular);
      - Understand why they failed (if they failed); and
      - Analyze the market trends and demands from user.
 
 - **Communicate Practical Difficulties**
-   - A customer would want his or her product to be delivered on time and bug-free, but a tester knows what the difficulties are when an idea is implemented in terms of software and verifying whether it's correct or not. Most of the times, deadlines are missed and there are lapses in communication about it. A tester should learn how to be a clear communicator.
+   - A customer would want his or her product to be delivered on time and bug-free, but a QA tester knows what the difficulties are when an idea is implemented in terms of software and verifying whether it's correct or not. Most of the times, deadlines are missed and there are lapses in communication about it. A QA tester should learn how to be a clear communicator.
 
    *You can read this [article](https://www.softwaretestinghelp.com/tester-and-developer-communication/) to learn more.*
 
@@ -48,7 +47,7 @@ As a tester, you are supposed to do many things apart from validating the softwa
 ---
 
 
-## Traits of a Good Software Tester
+## Traits of a Good QA Tester
 
 - **Explorers and Creative**
    - Not afraid to venture into unknown situations and can think up creative and even off-the-wall approaches to find bugs.
@@ -66,19 +65,19 @@ As a tester, you are supposed to do many things apart from validating the softwa
    - Makes decisions about what to test, how long will it take and if the problem they're looking at is really a bug.
 
 - **Tactful and diplomatic** 
-   - A software tester is the bearer of bad news for programmers, a good one knows how to professionally work with programmers.
+   - A QA tester is the bearer of bad news for programmers, a good one knows how to professionally work with programmers.
 
 - **Persuasive** 
    - Can demonstrate and give a clear point on why the bug needs to be fixed.
 
-As a software tester you should:
+As a QA tester you should:
 - Be thorough; 
 - Use your best judgment; and
 - Be reasonable.
 ---
 
 
-## Skills of a Good Software Tester
+## Skills of a Good QA Tester
 
 - **Fast learning** 
    - Can simplify the task and execute quickly understand the requirements and the purpose of the software and can cope well with changes.
@@ -90,10 +89,10 @@ As a software tester you should:
    - Should clearly understand who the end-user is, what purpose the product serves, and how it will be useful to the customer.
 
 - **Communication and collaboration skills**
-   - Software testers constantly interact with project team members, so having a good communication and teamwork skills are essential.
+   - QA testers constantly interact with project team members, so having a good communication and teamwork skills are essential.
 
 - **Curiosity** 
-   - Software testers need to ask meaningful questions about the quality of the product that will yield more information and help perform testing effectively.
+   - QA testers need to ask meaningful questions about the quality of the product that will yield more information and help perform testing effectively.
 
 - **Self-organized with no monitoring required** 
     - Knows how to prioritize and estimate task execution without any assistance. Seniors try to modify their working style to match the processes.
@@ -103,7 +102,7 @@ As a software tester you should:
 ---
 
 
-## Responsibilities of a Software Tester
+## Responsibilities of a QA Tester
 
 - **Daily status reports** 
    - Must inform the leads about the testing activities performed via daily status reports.
@@ -128,6 +127,6 @@ As a software tester you should:
 ---
 
 ##### Sources:
-- Software Tester and Traits - Chapter 1 of Software Testing (Second Edition) by Ron Patton
-- Software Tester's Goals - [Top 7 Major Goals Of A Software Tester – Are You A “Made” Tester Or “Chosen” One?](https://www.softwaretestinghelp.com/goals-of-a-software-tester/)
+- QA  Tester and Traits - Chapter 1 of Software Testing (Second Edition) by Ron Patton
+- QA  Tester's Goals - [Top 7 Major Goals Of A Software Tester – Are You A “Made” Tester Or “Chosen” One?](https://www.softwaretestinghelp.com/goals-of-a-software-tester/)
 - Skills of a Good Software Tester - [Manual QA Engineer Skills](https://www.altexsoft.com/blog/engineering/qa-engineering-roles-skills-tools-and-responsibilities-within-a-testing-team/)
