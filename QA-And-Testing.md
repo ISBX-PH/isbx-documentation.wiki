@@ -22,6 +22,8 @@ In this page:
 > The goal of a software tester : find bugs, find them as early as possible, and make sure they get fixed.
 >
 > The goal of a QA person: create and enforce standards and methods to improve the development process and to prevent bugs from ever occurring. 
+> 
+> Of course, there is overlap. Some testers will do a QA tasks and some QAs will perform testing. The two jobs and their tasks are intertwined. What's important is that you know what your primary job responsibilities are and communicate that information to the rest of the team
 
 |               | Quality Assurance | Testing       |
 | :-----------: | :---------------: | :-----------: |
