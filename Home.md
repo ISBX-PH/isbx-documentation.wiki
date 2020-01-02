@@ -5,25 +5,30 @@
 
 ## To Do _(upon receiving the ticket...)_
 
-### Read the Ticket
+Gather requirements as much as possible, gather what is, and what wanted to happen:
 
-Most of the time, the ticket includes the "Reproduction Steps" and also the conditions about the bug like:
+* Understand existing conditions. (Ex: App/OS Version, Supported Devices, Server Environments, etc.)
+* Understand who are the actors (or users) of the particular ticket. (Ex: Admin, User, Super Admin, etc.)
+* Understand what wanted to happen. (Ex: Button clicks, Field Inputs, What to Display, etc.)
+* Understand what are the acceptable criteria. (Ex: Constraints, Conditions, Limits, etc.)
 
-* Pre-existing conditions
-* App Version Occurred
-* Account Used
-* Phones Used
-* Server Used Against
+If the requirements are unclear (or cannot be reproduced), ask from the creator of the ticket for more clarifications. Other sources for requirements could be (but not limited to):
 
-### Verify the Issue
+* From the Jira Ticket itself
+* From the Wireframes & Comps
+* From Meetings and Conversations
+* And even from the QA Test Cases
 
-Sometimes the bug only exists in a very specific conditions, and should not be disclosed as fixed if it was only working on the emulator.
+If the requirements are already fulfilled, move the ticket to the Code Review column and assign it to the code reviewer. But if the requirements doesn't line up (or clash together), discuss it with the team so everybody is aware. Next is to analyze what needs to be done to fulfill the requirements:
 
-NOTE: If the issue was indeed fixed, assign the Jira ticket to your Lead, and move the ticket into "Code Review"
+* Does it needs to do something on the server-side?
+* Does it needs to do something on the client-side?
+* What access / credential does it needs? 
+* What are the skills (and knowledge) needed?
+* How long will it be developed?
 
-### Analyze the Issue
+If there are blockers found, communicate to the immediate superior immediately.
 
-If the issue was indeed can be reproduced, make a quick assessment what was the source of the bug. Sometimes the bug is a server-sided bug and needed to be fixed on the server-side. Also we need to do a quick assessment what would it take to fix the issue if whether it is a simple one, or needs more time (like refactoring). If it may need large amounts of time, your Lead must be notified with it.
 
 -----
 
