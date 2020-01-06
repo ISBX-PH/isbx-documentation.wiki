@@ -94,7 +94,6 @@ Please do the Pull Request Checklist first before making a Pull Request.
 
 
 * Know the Process
-  * Gather Requirements
   * [Test Planning](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Test-Planning)
   * [Create Initial Test Cases](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Creating-Test-Cases)
     * [Tool](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-TestRail)
