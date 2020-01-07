@@ -36,16 +36,14 @@ If there are blockers found, communicate to the immediate superior immediately.
 
 ### Make a new Branch
 
-If you'll start with the fix, go to your code and switch to the main branch and update it. Once it is updated, branch out from it using the Branch Naming Convention.
+If you'll start with the fix, go to your code and switch to the main branch and update it. Once it is updated, branch out from it using the Branch Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions).
 
-__Git Flow__. Typically there are four types of branches:
+Typically there are four types of branches:
 
 * `master` - Code that matches the production.
 * `develop` - Code that is still under development.
 * `feature/` - An individual feature.
 * `hotfix/` - Usually bug fixes.
-
-When developing a new feature, the Developers/QAs will branch out from the `develop` branch. And make commits to that separate branch. For its naming conventions, please check: [Naming Conventions](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions). Once they are finished with their feature (or bugfix), they'll make a Pull Request to the `develop` branch using this guideline: [Pull Request Checklist](https://github.com/ISBX-PH/isbx-documentation/wiki/Pull-Request-Checklist).
 
 
 ### Make Your Fixes
