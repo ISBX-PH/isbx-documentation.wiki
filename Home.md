@@ -50,7 +50,7 @@ Typically there are four types of branches:
 
 While you are making fixing on the newly created branch, do this in a regular interval:
 
-* Commit and Push your codes
+* Commit and Push your codes (using Commit Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions))
 * Log your work
 
 
