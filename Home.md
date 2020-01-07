@@ -90,11 +90,11 @@ Before making a Pull Request, make sure you followed this checklist:
 The code reviewer will then review your work and if the code is ok, then it will be merged. If not, then he'll leave a comment and return it back.
 
 
-### Merge Conflicts
+### Fix Merge Conflicts
 
 Given the number of developers that may be working on a project, it may be common to run into merge conflicts and being able to properly handle and resolve conflicts is a huge part of developing as part of a team.
 
-0. Why did this merge conflict happen?
+__Why did this merge conflict happen__?
 
 > Most merge are the result of people working the same file. If you are doing small commits, these conflicts are usually easy to resolve. It becomes very clear which one if not both changes need to stay in the code base. HOWEVER, you may run into situations where it is not so clear how to resolve this. Best practice is to reach out to the developer who's code you are conflicting with and understand what they were trying to do.
 
