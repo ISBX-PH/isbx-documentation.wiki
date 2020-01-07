@@ -171,3 +171,5 @@ Explanation:
 -----
 
 ## Done _(upon the ticket is verified...)_
+
+Not necessarily once a ticket is verified, but at the end of the day make an inventory what have you done. Other projects require and work log EOB, and other project usually have status meeting in the morning.
