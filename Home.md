@@ -36,7 +36,7 @@ If there are blockers found, communicate to the immediate superior immediately.
 
 ### Make a new Branch
 
-If you'll start with the fix, go to your code and switch to the develop branch and update it. Once it is updated, branch out from it using the Branch Naming Convention.
+If you'll start with the fix, go to your code and switch to the main branch and update it. Once it is updated, branch out from it using the Branch Naming Convention.
 
 __Git Flow__. Typically there are four types of branches:
 
