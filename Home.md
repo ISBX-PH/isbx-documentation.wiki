@@ -131,7 +131,7 @@ It's important to understand the context because you don't want to inadvertently
     * [Tool](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-TestRail)
   * Testing
     * [Install App (mobile)](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Install-App-Using-Beta)
-    * Exploratory Testing
+    * [Exploratory Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Exploratory-Testing)
     * [Report Found Bugs](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Creating-Tickets)
     * Verify Fixes/New Features
        * [Verify Fixes](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Ticket-Testing)
