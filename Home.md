@@ -135,7 +135,7 @@ It's important to understand the context because you don't want to inadvertently
     * [Report Found Bugs](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Creating-Tickets)
     * Verify Fixes/New Features
        * [Verify Fixes](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Ticket-Testing)
-       * Regression Test
+       * [Regression Test](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Regression-Testing)
 
 * [EOD Report](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-End-of-Day-Report)
 
