@@ -4,6 +4,7 @@ In this page:
 * [People, Places and Things](#People-Places-and-Things)
 * [Definitions](#Definitions)
 * [Inter-Group Responsibilities](#Inter-Group-Responsibilities)
+* [What Will and Won't Be Tested](#What-Will-and-Wont-Be-Tested)
 
 ---
 
