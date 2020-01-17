@@ -7,7 +7,8 @@
 
 # Guidelines for writing test cases
 ## 1. Understand Requirements
-Do not assume any requirements by your own. If there are unclear, misleading or incomplete requirements, feel free to ask questions to your business analyst of project manager. Don’t ask to developers on this.
+Do not assume any requirements on your own. If there are unclear, misleading or incomplete requirements, feel free to ask questions to your business analyst or project manager. Don’t ask developers about this.
+
 ### Requirements
 1. **Wireframes** - (aka page schematic or screen blueprint) is a visual guide that represents the skeletal framework of a website
 2. **Comps** - a comprehensive layout or comprehensive, usually shortened to comp, is the page layout of a proposed design as initially presented by the designer to a client
