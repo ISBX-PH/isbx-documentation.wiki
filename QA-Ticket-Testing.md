@@ -39,7 +39,7 @@ to yourself first then proceed to the flowchart
 ## Updating The Status (Closed or Done)
 ### When should we close a ticket:
 * When there are test cases linked that will cover the ticket requirements or acceptance criteria
-* When the requirements or acceptance criteria has been met
+* When the requirements, acceptance criteria, or expected results in the test cases have been met
 * When the UI matches the comps
 
 ### What should be done in the ticket before closing:
@@ -62,7 +62,7 @@ to yourself first then proceed to the flowchart
     
 ## Updating The Status (Reopened)
 ### When should we reopen a ticket:
-* When the requirements or acceptance criteria has not been met; or
+* When the requirements, acceptance criteria or the expected results in the test cases have not been met; or
 * When the UI does not match with the comps; or
 * When there is/are regression issue/s that greatly affect the functionality of the fix in the ticket.
 
