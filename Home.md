@@ -112,6 +112,9 @@ It's important to understand the context because you don't want to inadvertently
 
 ## Quality Assurance _(upon the PR is approved...)_
 
+* [Manual Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Manual-Testing)
+* Automated Testing
+
 * Know the Basics 
   * [Quality Assurance and Software Testing: What's the Difference?](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-And-Testing)
   * [Software Quality Assurance and Software Testers](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester)
