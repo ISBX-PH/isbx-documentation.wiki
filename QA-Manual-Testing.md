@@ -18,3 +18,5 @@
 * Actual Testing
    * [Install App (mobile)](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Install-App-Using-Beta)
    * [Do a Smoke Test](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Smoke-Test)
+   * [Verify Fixes for Tickets](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Ticket-Testing)
+   * [Create New Tickets](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Creating-Tickets)
