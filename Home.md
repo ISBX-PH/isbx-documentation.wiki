@@ -112,7 +112,7 @@ It's important to understand the context because you don't want to inadvertently
 
 ## Quality Assurance _(upon the PR is approved...)_
 
-* [Manual Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/Manual-Testing)
+* [Manual Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Manual-Testing)
 * Automated Testing
 
 * Know the Basics 
