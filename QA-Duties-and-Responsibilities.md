@@ -2,6 +2,7 @@
 
 In this page:
 * [Duties and Responsibilities](#Duties-and-Responsibilities)
+* [Other Goals of a QA](#Other-Goal-of-a-QA)
 
 ---
 ## Duties and Responsibilities
