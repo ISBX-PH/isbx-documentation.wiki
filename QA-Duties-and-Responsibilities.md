@@ -43,4 +43,4 @@ Here are some of your tasks as a QA:
 ---
 Source/s:
 * [Duties and Responsibilities](https://www.thebalancecareers.com/list-of-software-quality-assurance-qa-engineer-skills-2062484)
-* QA Tester's Goals - Top 7 Major Goals Of A Software Tester – Are You A “Made” Tester Or “Chosen” One?
+* QA  Tester's Goals - [Top 7 Major Goals Of A Software Tester – Are You A “Made” Tester Or “Chosen” One?](https://www.softwaretestinghelp.com/goals-of-a-software-tester/)
