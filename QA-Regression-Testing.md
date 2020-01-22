@@ -15,6 +15,7 @@ In this page:
 
 
 ## When To Do a Regression Test
+* Days or Weeks before scheduled release
 * Change in requirements and code is modified according to the requirement
 * New feature is added to the software
 * Defect fixing
