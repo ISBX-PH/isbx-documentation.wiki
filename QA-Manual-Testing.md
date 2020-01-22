@@ -22,3 +22,5 @@
    * [Create New Tickets](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Creating-Tickets)
    * [Do a Regression Test](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Regression-Testing)
    * [Other Types of Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Types-of-Testing)
+* After Testing
+   * [End of Day (EOD) Report](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-End-Of-Day-Report)
