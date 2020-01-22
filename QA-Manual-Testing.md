@@ -20,3 +20,4 @@
    * [Do a Smoke Test](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Smoke-Test)
    * [Verify Fixes for Tickets](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Ticket-Testing)
    * [Create New Tickets](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Creating-Tickets)
+   * [Other Types of Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Types-of-Testing)
