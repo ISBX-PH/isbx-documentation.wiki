@@ -6,6 +6,9 @@ In this page:
 * [Examples of Non-Functional Testing](#Examples-of-Non-Functional-Testing)
 
 ---
+See also : 
+* [White Box and Black Box Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-White-Box-and-Black-Box-Testing)
+* [Usability Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Usability-Testing)
 ---
 
 ## Functional Testing
