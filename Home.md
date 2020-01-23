@@ -115,44 +115,6 @@ It's important to understand the context because you don't want to inadvertently
 * [Manual Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Manual-Testing)
 * Automated Testing
 
-* Know the Basics 
-  * [Quality Assurance and Software Testing: What's the Difference?](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-And-Testing)
-  * [Software Quality Assurance and Software Testers](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester)
-      * [Goals](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester#QA-Testers-Goal)
-      * [Traits](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester#Traits-of-a-Good-QA-Tester)
-      * [Skills](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester#Skills-of-a-Good-QA-Tester)
-      * [Responsibilities](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Tester#Responsibilities-of-a-QA-Tester)
-  * [Software Bugs](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Software-Bug)
-  * [Types of Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Types-of-Testing)
-     * [White Box and Black Box Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-White-Box-and-Black-Box-Testing)
-     * [Usability Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Usability-Testing)
-
-
-* Know the Process
-  * [Test Planning](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Test-Planning)
-  * [Create Initial Test Cases](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Creating-Test-Cases)
-    * [Tool](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-TestRail)
-  * Testing
-    * [Install App (mobile)](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Install-App-Using-Beta)
-    * [Exploratory Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Exploratory-Testing)
-    * [Report Found Bugs](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Creating-Tickets)
-    * Verify Fixes/New Features
-       * [Verify Fixes](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Ticket-Testing)
-       * [Regression Test](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Regression-Testing)
-
-* [EOD Report](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-End-of-Day-Report)
-
-
-
-
-
-
-
-
-
-
-
-
 ### Testing Levels
 
 |            |   __Unit__  | __Integration__ |    __E2E__    |
