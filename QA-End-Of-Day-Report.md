@@ -1,6 +1,12 @@
 # End of Day Report or Daily Status Report
 
 In this page:
+* [What to include in you EOD or Daily Status Report](#What-to-include-in-you-EOD-or-Daily-Status-Report)
+   * [Recipients](#Recipients)
+   * [Summary](#Summary)
+   * [Tickets](#Tickets)
+      * [Created Tickets](#Created-Tickets)
+      * [Retested Tickets](#Retested-Tickets)
 
 ---
 > Note: Sending of Daily Work Report is per Project allocation. 
@@ -62,11 +68,26 @@ In this page:
 
 > Bullet Type
 
-* Kim was able to retested the following tickets:
+* Kim was able to retest the following tickets:
   * Closed: 
      * [RIPPLE-3493](https://isbxcorp.atlassian.net/browse/RIPPLE-3493) - iOS | Editor's Choice | Removing of post wasn't removed on the list instantly
-     * [RIPPLE-3460](https://isbxcorp.atlassian.net/browse/RIPPLE-3460)
-Android | Push Notifications | Votes, Trending User and Nomination Toggle Button
+     * [RIPPLE-3460](https://isbxcorp.atlassian.net/browse/RIPPLE-3460) - Android | Push Notifications | Votes, Trending User and Nomination Toggle Button
+  * Reopened: 
+     * [RIPPLE-1984](https://isbxcorp.atlassian.net/browse/RIPPLE-1984) - Server | Featured Post
+* Edgardo was able to retest the following tickets:
+   * Closed:
+     * [RIPPLE-2706](https://isbxcorp.atlassian.net/browse/RIPPLE-2706) - iOS| Photo Preview | Header Search Field Issues
+
+> Table
+
+| Ticket# | Summary | Status | Notes | QA |
+|---------|---------|--------|-------|----|
+|[RIPPLE-3493](https://isbxcorp.atlassian.net/browse/RIPPLE-3493)|iOS - Editor's Choice - Removing of post wasn't removed on the list instantly|Closed|Post can be instantly removed now|Kim|
+|[RIPPLE-3460](https://isbxcorp.atlassian.net/browse/RIPPLE-3460)|Android - Push Notifications - Votes, Trending User and Nomination Toggle Button|Closed| Push notification were received|Kim|
+|[RIPPLE-1984](https://isbxcorp.atlassian.net/browse/RIPPLE-1984)|Server - Featured Post|Reopened|Featured Posts are not being displayed|Kim|
+|[RIPPLE-2706](https://isbxcorp.atlassian.net/browse/RIPPLE-2706)|iOS - Photo Preview - Header Search Field Issues|Closed|Header search field is rendered properly now|Edgardo|
+
+
 ---
 
 
