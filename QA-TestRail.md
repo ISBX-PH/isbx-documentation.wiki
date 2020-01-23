@@ -15,7 +15,7 @@ In this page:
 * [Test Runs](#Test-Runs)
    * [Add a Test Run](#Add-a-Test-Run)
 * [Test Results](#Test-Results)
-* [Reports](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-TestRail-Project-Reports)
+* [Reports](#Reports)
    * [Types](#Types)
    * [Create Report](#Create-Report)
 
