@@ -24,3 +24,7 @@
    * [Other Types of Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Types-of-Testing)
 * After Testing
    * [End of Day (EOD) Report](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-End-Of-Day-Report)
+
+---
+
+* [A little guide with testing :)](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Testing-Simple-Guide)
