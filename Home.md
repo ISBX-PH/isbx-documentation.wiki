@@ -1,5 +1,6 @@
 # ISBX Workflow
 
+![](https://github.com/ISBX-PH/isbx-documentation/raw/master/Workflow.png)
 
 -----
 
