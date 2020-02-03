@@ -6,7 +6,7 @@
 
 -----
 
-## To Do _(upon receiving the ticket...)_
+![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderToDo.png)
 
 Gather requirements as much as possible, gather what is, and what wanted to happen:
 
@@ -35,9 +35,7 @@ If there are blockers found, communicate to the immediate superior immediately.
 
 -----
 
-![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderDeveloment.png)
-
-## Development _(upon starting the work...)_
+![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderDevelopment.png)
 
 ### Make a new Branch
 
@@ -74,7 +72,7 @@ Please do the Pull Request Checklist first before making a Pull Request.
 
 -----
 
-## Code Review _(upon finishing your work...)_
+![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderCodeReview.png)
 
 Before making a Pull Request, make sure you followed this checklist:
 
@@ -115,7 +113,7 @@ It's important to understand the context because you don't want to inadvertently
 
 -----
 
-## Quality Assurance _(upon the PR is approved...)_
+![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderQualityAssurance.png)
 
 * [Manual Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Manual-Testing)
 * Automated Testing
@@ -140,6 +138,6 @@ Explanation:
 
 -----
 
-## Done _(upon the ticket is verified...)_
+![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderDone.png)
 
 Not necessarily once a ticket is verified, but at the end of the day make an inventory what have you done. Other projects require and work log EOB, and other project usually have status meeting in the morning.
