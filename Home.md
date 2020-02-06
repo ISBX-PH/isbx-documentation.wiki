@@ -39,7 +39,7 @@ If there are blockers found, communicate to the immediate superior immediately.
 
 ### Git Flow
 
-If you'll start with the fix, go to your code and switch to the main branch and update it. Once it is updated, branch out from it using the Branch Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions).
+If you'll start your work, switch to the main branch and update it. Once it is updated, branch out from it using the Branch Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions).
 
 Typically there are four types of branches:
 
