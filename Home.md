@@ -54,6 +54,11 @@ While you are coding on the newly created branch, do this in a regular interval:
 This is important specially in the scenario where you won't be able to work the next day, as someone could easily cover you.
 
 
+### Coding Guidelines
+
+![](https://books.google.com/books/content/images/frontcover/ik0qCTVzl44C?fife=w200-h300)
+
+
 -----
 
 ![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderCodeReview.png)
