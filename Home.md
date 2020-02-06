@@ -37,6 +37,8 @@ If there are blockers found, communicate to the immediate superior immediately.
 
 ![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderDevelopment.png)
 
+![](https://nvie.com/img/fb@2x.png)
+
 If you'll start with the fix, go to your code and switch to the main branch and update it. Once it is updated, branch out from it using the Branch Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions).
 
 Typically there are four types of branches:
@@ -61,7 +63,7 @@ For every project, they'll have their own coding practices they adhere, it's bet
 * Look at the `README.md` for possible coding standards, formats, principles, disciplines, etc.
 * Observe the general structure, architecture, or design pattern of the software.
 * Ask your lead and teammates for peer review. Jot down their review comments.
-* Basically __DO YOUR BEST__ Do not do anything that you know is already wrong (copy-pasting, redundant codes, grossly unoptimized solution, etc.)
+* Basically __DO YOUR BEST__ Do not do anything that you know is already wrong (copy-pasting, redundant codes, hacks, quick fixes, etc.)
 
 __Read a lot__. There are hundred of books, articles in the internet on how to code properly, here are some suggestions:
 
