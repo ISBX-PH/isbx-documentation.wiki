@@ -37,8 +37,6 @@ If there are blockers found, communicate to the immediate superior immediately.
 
 ![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderDevelopment.png)
 
-### Make a new Branch
-
 If you'll start with the fix, go to your code and switch to the main branch and update it. Once it is updated, branch out from it using the Branch Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions).
 
 Typically there are four types of branches:
@@ -48,31 +46,17 @@ Typically there are four types of branches:
 * `feature/` - An individual feature.
 * `hotfix/` - Usually bug fixes.
 
-
-### Make Your Fixes
-
 While you are making fixing on the newly created branch, do this in a regular interval:
 
 * Commit and Push your codes (using Commit Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions))
 * Log your work
 
 
-### Verify Your Fixes
-
-Make a quick run if your fixes is actually working:
-
-* Make sure it builds (if it has a CI server, make sure it builds)
-* Make sure codes if properly formatted (Organize Imports, Format Codes, Remove Debug Codes)
-* Make sure it didn't break other features
-
-### Make a Pull Request
-
-Please do the Pull Request Checklist first before making a Pull Request.
-
-
 -----
 
 ![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderCodeReview.png)
+
+### Make a Pull Request
 
 Before making a Pull Request, make sure you followed this checklist:
 
