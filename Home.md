@@ -56,17 +56,18 @@ This is important specially in the scenario where you won't be able to work the 
 
 ### Best Coding Practices
 
-There are hundred of books, articles in the internet on how to code properly:
-
-![](https://books.google.com/books/content/images/frontcover/ik0qCTVzl44C?fife=w200-h300) ![](https://books.google.com/books/content/images/frontcover/LpVCAwAAQBAJ?fife=w200-h300) ![](https://books.google.com/books/content/images/frontcover/sS7aPtrUuw4C?fife=w200-h300)
-
-For video: https://cleancoders.com/video-details/clean-code-episode-1
-
-For every project, they'll have their own coding practices adhere to, it's better:
+For every project, they'll have their own coding practices they adhere, it's better to:
 
 * Look at the `README.md` for possible coding standards, formats, principles, disciplines, etc.
-* Ask your lead and peers.
-* Take note previous code review comments.
+* Observe the general structure, architecture, or design pattern of the software.
+* Ask your lead and teammates for peer review. Jot down their review comments.
+* Basically __DO YOUR BEST__ Do not do anything that you know is already wrong (copy-pasting, redundant codes, grossly unoptimized solution, etc.)
+
+__Read a lot__. There are hundred of books, articles in the internet on how to code properly, here are some suggestions:
+
+![](https://books.google.com/books/content/images/frontcover/ik0qCTVzl44C?fife=w200-h300) ![](https://books.google.com/books/content/images/frontcover/LpVCAwAAQBAJ?fife=w200-h300) ![](https://books.google.com/books/content/images/frontcover/6oHuKQe3TjQC?fife=w200-h300)
+
+For video (FREE): https://cleancoders.com/video-details/clean-code-episode-1
 
 
 -----
