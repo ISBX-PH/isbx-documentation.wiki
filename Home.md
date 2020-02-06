@@ -69,8 +69,9 @@ __Read a lot__. There are hundred of books, articles in the internet on how to c
 
 ![Clean Coder](https://books.google.com/books/content/images/frontcover/ik0qCTVzl44C?fife=w200-h300) ![Design Patterns](https://books.google.com/books/content/images/frontcover/6oHuKQe3TjQC?fife=w200-h300)
 
-For videos (FREE): https://cleancoders.com/video-details/clean-code-episode-1
-For wikis: https://en.wikipedia.org/wiki/Best_coding_practices
+* For videos (FREE): https://cleancoders.com/video-details/clean-code-episode-1
+* For wikis: https://en.wikipedia.org/wiki/Best_coding_practices
+
 
 -----
 
