@@ -60,10 +60,10 @@ This is important specially in the scenario where you won't be able to work the 
 
 For every project, they'll have their own coding practices they adhere, it's better to:
 
-* Look at the `README.md` for possible coding standards, formats, principles, disciplines, etc.
+* Look for `README.md` for agreed coding standards, formats, principles, disciplines, etc.
 * Observe the general structure, architecture, or design pattern of the software.
-* Ask your lead and teammates for peer review. Jot down their review comments.
-* Basically __DO YOUR BEST__ Do not do anything that you know is already wrong (copy-pasting, redundant codes, hacks, quick fixes, etc.)
+* Ask your lead and teammates for peer review; jot down their review comments.
+* Basically __DO YOUR BEST__, do not do anything that you already know is wrong (copy-pasting, hacks, quick fixes, etc.)
 
 __Read a lot__. There are hundred of books, articles in the internet on how to code properly, here are some suggestions:
 
