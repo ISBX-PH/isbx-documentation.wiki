@@ -56,7 +56,7 @@ This is important specially in the scenario where you won't be able to work the 
 
 ### Best Coding Practices
 
-![](https://books.google.com/books/content/images/frontcover/ik0qCTVzl44C?fife=w200-h300) ![](https://books.google.com/books/content/images/frontcover/sS7aPtrUuw4C?fife=w200-h300)
+![](https://books.google.com/books/content/images/frontcover/ik0qCTVzl44C?fife=w200-h300) ![](https://books.google.com/books/content/images/frontcover/LpVCAwAAQBAJ?fife=w200-h300) ![](https://books.google.com/books/content/images/frontcover/sS7aPtrUuw4C?fife=w200-h300)
 
 
 -----
