@@ -46,10 +46,12 @@ Typically there are four types of branches:
 * `feature/` - An individual feature.
 * `hotfix/` - Usually bug fixes.
 
-While you are making fixing on the newly created branch, do this in a regular interval:
+While you are coding on the newly created branch, do this in a regular interval:
 
 * Commit and Push your codes (using Commit Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions))
 * Log your work
+
+This is important specially in the scenario where you won't be able to work the next day, as someone could easily cover you.
 
 
 -----
