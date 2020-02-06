@@ -67,7 +67,7 @@ __Read a lot__. There are hundred of books, articles in the internet on how to c
 
 ![](https://books.google.com/books/content/images/frontcover/ik0qCTVzl44C?fife=w200-h300) ![](https://books.google.com/books/content/images/frontcover/6oHuKQe3TjQC?fife=w200-h300)
 
-For video (FREE): https://cleancoders.com/video-details/clean-code-episode-1
+For videos (FREE): https://cleancoders.com/video-details/clean-code-episode-1
 
 
 -----
