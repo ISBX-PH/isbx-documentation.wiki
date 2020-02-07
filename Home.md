@@ -69,7 +69,7 @@ For every project, they'll have their own coding practices they adhere, it's bet
 
 __Read a lot__. There are hundred of books, articles in the internet on how to code properly, here are some suggestions:
 
-![Clean Coder](https://books.google.com/books/content/images/frontcover/ik0qCTVzl44C?fife=w200-h300) ![Design Patterns](https://books.google.com/books/content/images/frontcover/6oHuKQe3TjQC?fife=w200-h300)
+![Clean Coder](https://books.google.com/books/content/images/frontcover/ik0qCTVzl44C?fife=w200-h300) ![Code Complete](https://books.google.com/books/content/images/frontcover/LpVCAwAAQBAJ?fife=w200-h300)
 
 * For videos (FREE): https://cleancoders.com/video-details/clean-code-episode-1
 * For wikis: https://en.wikipedia.org/wiki/Best_coding_practices
