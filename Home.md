@@ -37,6 +37,8 @@ If there are blockers found, communicate to the immediate superior immediately.
 
 ![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderDevelopment.png)
 
+![](https://github.com/ISBX-PH/isbx-documentation/raw/master/ISBXGitFlow.png)
+
 ### Git Flow
 
 If you'll start your work, switch to the main branch and update it. Once it is updated, branch out from it using the Branch Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions).
