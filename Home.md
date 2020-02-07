@@ -43,12 +43,11 @@ If there are blockers found, communicate to the immediate superior immediately.
 
 Once finished knowing the needs to be done, the Git flow is the branch out from the main branch, do the work in the separate branch then merge it back to the main branch through pull request. See also [(Branch Naming Convention) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions).
 
-Typically there are four types of branches:
+Typically here are the different branches:
 
-* `master` - Code that matches the production.
-* `develop` - Code that is still under development.
-* `feature/` - An individual feature.
-* `hotfix/` - Usually bug fixes.
+* Main Branch - Usually the `master` or `develop` branch.
+* Feature Branches - Usually have a prefix of `feature/`.
+* Bug Fix Branches - Usually have a prefix of `hotfix/`.
 
 While you are coding on the newly created branch, do this in a regular interval:
 
