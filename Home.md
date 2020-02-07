@@ -45,9 +45,9 @@ Once finished knowing the needs to be done, the Git flow is the branch out from 
 
 Typically here are the different branches:
 
-* Main Branch - Usually the `master` or `develop` branch.
-* Feature Branches - Usually have a prefix of `feature/`.
-* Bug Fix Branches - Usually have a prefix of `hotfix/`.
+* __Main Branch__ - Usually the `master` or `develop` branch.
+* __Feature Branches__ - Usually have a prefix of `feature/`.
+* __Bug Fix Branches__ - Usually have a prefix of `hotfix/`.
 
 While you are coding on the newly created branch, do this in a regular interval:
 
