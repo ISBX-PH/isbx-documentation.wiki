@@ -41,7 +41,7 @@ If there are blockers found, communicate to the immediate superior immediately.
 
 ### Git Flow
 
-If you'll start your work, switch to the main branch and update it. Once it is updated, branch out from it using the Branch Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions).
+Once finished knowing the needs to be done, the Git flow is the branch out from the main branch, do the work in the separate branch then merge it back to the main branch through pull request. See also [(Branch Naming Convention) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions).
 
 Typically there are four types of branches:
 
