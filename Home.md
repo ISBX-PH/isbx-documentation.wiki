@@ -41,17 +41,25 @@ If there are blockers found, communicate to the immediate superior immediately.
 
 ### Git Flow
 
-Once finished knowing the needs to be done, the Git flow is the branch out from the main branch, do the work in the separate branch then merge it back to the main branch through pull request. See also [(Branch Naming Convention) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions).
+Once finished knowing the needs to be done, the Git flow is the branch out from the main branch, do the work in the separate branch then merge it back to the main branch through pull request. Here is an example of branching out from the main branch:
 
-Typically here are the different branches:
+```
+git checkout master
+git pull
+git checkout -b feature/login-api-integration
+```
+
+Typically the different branches are:
 
 * __Main Branch__ - Usually the `master` or `develop` branch.
 * __Feature Branches__ - Usually have a prefix of `feature/`.
 * __Bug Fix Branches__ - Usually have a prefix of `hotfix/`.
 
+When creating branches (as well as making commits), there's naming convention to be followed [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions)
+
 While you are coding on the newly created branch, do this in a regular interval:
 
-* Commit and Push your codes (using Commit Naming Convention [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions))
+* Commit and Push your codes
 * Log your work
 
 This is important specially in the scenario where you won't be able to work the next day, as someone could easily cover you.
