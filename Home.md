@@ -66,7 +66,7 @@ git push
 **Reminders**:
 
 * When creating branches and making commits, there's naming convention to be followed [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions)
-* Do this in a regular interval: (1) Commit and Push your codes (2) Log your work. This is important specially in the scenario where you won't be able to work the next day, as someone could easily cover you.
+* Do this at a regular interval: (1) Commit and Push your codes (2) Log your work. This is important specially in the scenario where you won't be able to work the next day, as someone could easily cover you.
 
 
 ### Best Coding Practices
