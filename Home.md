@@ -55,7 +55,7 @@ Typically the different branches are:
 * __Feature Branches__ - Usually have a prefix of `feature/`.
 * __Bug Fix Branches__ - Usually have a prefix of `hotfix/`.
 
-After creating a branch, start coding and occasionally do some commits. Here is an example of making a commit:
+After creating a branch, start coding and occasionally do some commits. Here is an example of making and pushing commit:
 
 ```
 git add .
@@ -133,25 +133,7 @@ It's important to understand the context because you don't want to inadvertently
 
 ![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderQualityAssurance.png)
 
-* [Manual Testing](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Manual-Testing)
-* Automated Testing
-
-### Testing Levels
-
-|            |   __Unit__  | __Integration__ |    __E2E__    |
-|------------|:-----------:|:---------------:|:-------------:|
-| Difficulty |     Hard    |  Slightly Hard  |    Average    |
-| Speed      | Really Fast |       Fast      | Somewhat Slow |
-
-Explanation:
-
-* __Unit Testing__ - 
-* __Integration Testing__ -
-* __End-to-End Testing__ -
-
-### Testing Methods
-#### Manual Testing
-#### Automated Testing
+[Click here for Quality Assurance Portal](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Manual-Testing)
 
 
 -----
