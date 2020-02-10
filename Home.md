@@ -55,14 +55,18 @@ Typically the different branches are:
 * __Feature Branches__ - Usually have a prefix of `feature/`.
 * __Bug Fix Branches__ - Usually have a prefix of `hotfix/`.
 
-When creating branches (as well as making commits), there's naming convention to be followed [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions)
+After creating a branch, start coding and occasionally do some commits. Here is an example of making a commit:
 
-While you are coding on the newly created branch, do this in a regular interval:
+```
+git add .
+git commit -m "ABC-123: Implemented Login Logic"
+git push
+```
 
-* Commit and Push your codes
-* Log your work
+**Reminders**:
 
-This is important specially in the scenario where you won't be able to work the next day, as someone could easily cover you.
+* When creating branches and making commits, there's naming convention to be followed [(See Naming Conventions) ](https://github.com/ISBX-PH/isbx-documentation/wiki/Naming-Conventions)
+* Do this in a regular interval: (1) Commit and Push your codes (2) Log your work. This is important specially in the scenario where you won't be able to work the next day, as someone could easily cover you.
 
 
 ### Best Coding Practices
