@@ -25,7 +25,7 @@ In this page:
 * Bug
 * Story 
 
-_[Click](https://github.com/ISBX-PH/isbx-documentation/wiki/Ticket-Type-and-Priority-Level) for more details_
+_[Click](https://github.com/ISBX-PH/isbx-documentation/wiki/QA-Ticket-Type-and-Priority-Level) for more details_
 
 ## 3. Give the Summary
 * The short summary of a bug is the most accessible way of figuring out what the reported issue is. 
