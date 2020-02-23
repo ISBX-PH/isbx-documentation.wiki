@@ -3,6 +3,7 @@
 * [JIRA] A task that needs to be done.
 * A well-defined work assignment usually assigned to one person.
 ## 2. Sub-Task
+* An act that must be completed as an element of completing a larger and more complex task.
 ## 3. Feature
 * [JIRA] A new feature of the product, which has yet to be developed.
 * A distinguishing characteristic of a software item (e.g., performance, portability, or functionality).
