@@ -9,7 +9,7 @@
 * A distinguishing characteristic of a software item (e.g., performance, portability, or functionality).
 ## 4. Epic
 * [JIRA] A big user story that needs to be broken down. 
-* A big chunk of work that has one common objective. It could be a feature, customer request or business requirement.
+* A big chunk of work that has one common objective. It could be a feature, customer request or business requirement. [Click](https://www.atlassian.com/agile/project-management/epics) for more details.
 ## 5. Enhancement
 * [JIRA] An improvement or enhancement to an existing feature or task.
 * A noteworthy improvement to the product as part of a new version of it.
