@@ -8,7 +8,7 @@
 * [JIRA] A new feature of the product, which has yet to be developed.
 * A distinguishing characteristic of a software item (e.g., performance, portability, or functionality).
 ## 4. Epic
-* [JIRA] A big user story that needs to be broken down. Created by JIRA Software - do not edit or delete.
+* [JIRA] A big user story that needs to be broken down. 
 * A big chunk of work that has one common objective. It could be a feature, customer request or business requirement. Click for more details.
 ## 5. Enhancement
 * [JIRA] An improvement or enhancement to an existing feature or task.
