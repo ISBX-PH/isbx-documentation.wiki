@@ -31,7 +31,7 @@ to yourself first then proceed to the flowchart
 * Check the Acceptance Criteria or the Steps to Replicate
 * See if there are attached screenshots or screen recording. You can use them to make the issue more clear to test. 
 * If the ticket is a new feature, compare the actual UI to the expected UI (usually comps) attached. Make sure that they will match. 
-* If you have a clarification, ask questions. Do not assume something that your are not sure of. 
+* If you have a clarification, ask questions. Do not assume something that you are not sure of. 
 * Test the ticket using the acceptance criteria or steps to replicate, and follow the steps in the test cases also. Make sure the expected results or criteria are met. 
 * Do a quick test on the surrounding features to make sure that there are no regressions introduced.
 * As much as possible, test using different devices or browsers (specially when testing a marketing site)
