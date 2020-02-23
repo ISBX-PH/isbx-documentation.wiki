@@ -9,7 +9,7 @@ In this page:
 6. [Give the Description](#6-Give-the-Description)
 7. [Other fields that can be included in the ticket](#7-Other-fields-that-can-be-included-in-the-ticket)
 8. [Check Test Cases](#8-Check-Test-Cases)
-* [Additional tips when reporting a bug](#Additional tips when reporting a bug)
+* [Additional tips when reporting a bug](#Additional-tips-when-reporting-a-bug)
 
 ---
 
