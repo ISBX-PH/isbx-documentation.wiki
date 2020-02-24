@@ -89,6 +89,7 @@ _[Click](https://github.com/ISBX-PH/isbx-documentation/wiki/Ticket-Type-and-Prio
 * Look for an existing bug report before reporting the bug.
 * Be as specific and concise as possible (without leaving out relevant details).
 * Test in multiple environments if you expect it to be an environment-specific issue.
+* Look for an existing bug report before reporting the bug.
 * Avoid opinions. Unless you are submitting a feature request, you should stick to the facts and leave out how you would make the software if you were the developer.
 * Look for an existing bug report before reporting the bug. Seeing duplicate bug reports can be as annoying for a developer or product manager as it is to see duplicate bullet points in this list.
 
