@@ -8,6 +8,8 @@
 
 ![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderToDo.png)
 
+## Know the Problem
+
 Gather requirements as much as possible, gather what is, and what wanted to happen:
 
 * Understand existing conditions. (Ex: App/OS Version, Supported Devices, Server Environments, etc.)
@@ -22,7 +24,11 @@ If the requirements are unclear (or cannot be reproduced), communicate to the cr
 * From Meetings and Conversations
 * And even from the QA Test Cases
 
-If the requirements are already fulfilled, move the ticket to the Code Review column and assign it to the code reviewer. But if the requirements doesn't line up (or clash together), discuss it with the team so everybody is aware. Next is to analyze what needs to be done to fulfill the requirements:
+If the requirements are already fulfilled, move the ticket to the Code Review column and assign it to the code reviewer. But if the requirements doesn't line up (or clash together), discuss it with the team so everybody is aware.
+
+## Know the Solution
+
+Next is to analyze what needs to be done to fulfill the requirements:
 
 * Does it needs to do something on the server-side?
 * Does it needs to do something on the client-side?
