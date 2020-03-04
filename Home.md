@@ -43,7 +43,7 @@ If there are blockers found (or it will take too long), communicate to the immed
 * [Model–view–presenter](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter)
 * [Model–view–viewmodel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
 
-For more details about architectures and design patterns here are some suggestions:
+For more details about architectures and design patterns, here are some suggestions:
 
 ![Clean Architecture: A Craftsman's Guide to Software Structure and Design](https://books.google.com/books/content/images/frontcover/uGE1DwAAQBAJ?fife=w200-h300) ![Design Patterns: Elements of Reusable Object-Oriented Software](https://books.google.com/books/content/images/frontcover/6oHuKQe3TjQC?fife=w200-h300)
 
