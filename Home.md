@@ -141,4 +141,19 @@ git push                                    # Push to the repository
 
 ![](https://github.com/ISBX-PH/isbx-documentation/raw/master/HeaderDone.png)
 
-Not necessarily once a ticket is verified, but at the end of the day make an inventory what have you done. Other projects require and work log EOB, and other project usually have status meeting in the morning.
+From time to time, make sure to ready a report what you are doing (or did). Either:
+
+* Summarized Email at the end of the day.
+* Work log for every Jira ticket.
+* Face to face conversations.
+* Daily meetings.
+
+For the reports, here are the questions that needs to be answered:
+
+* What did you do yesterday?
+* What will you do today?
+* Is there any obstacle blocking you?
+
+Make the reports concise but yet specific: Direct to the point. For more details about reporting here are some suggestions:
+
+![Scrum: The Art of Doing Twice the Work in Half the Time](https://books.google.com/books/content/images/frontcover/93tIAwAAQBAJ?fife=w200-h300)
