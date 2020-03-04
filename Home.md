@@ -36,7 +36,16 @@ Next is to analyze what needs to be done to fulfill the requirements:
 * What are the skills (and knowledge) needed?
 * How long will it be developed?
 
-If there are blockers found, communicate to the immediate superior immediately.
+If there are blockers found (it will take too long), communicate to the immediate superior immediately. Know where to put (or how to put) the solutions also to make the overall architecture and design pattern consistent stable. Here are some architectural patterns:
+
+* [Microservices](https://en.wikipedia.org/wiki/Microservices)
+* [Model–view–controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
+* [Model–view–presenter](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter)
+* [Model–view–viewmodel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
+
+For more details about architectures and design patterns here are some suggestions:
+
+![Clean Architecture: A Craftsman's Guide to Software Structure and Design](https://books.google.com/books/content/images/frontcover/uGE1DwAAQBAJ?fife=w200-h300) ![Design Patterns: Elements of Reusable Object-Oriented Software](https://books.google.com/books/content/images/frontcover/6oHuKQe3TjQC?fife=w200-h300)
 
 
 -----
