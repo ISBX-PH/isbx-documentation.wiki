@@ -163,6 +163,4 @@ For the reports, here are the questions that needs to be answered:
 * What will you do today?
 * Is there any obstacle blocking you?
 
-Make the reports concise but yet specific: Direct to the point. For more details about reporting here are some suggestions:
-
-![Scrum: The Art of Doing Twice the Work in Half the Time](https://books.google.com/books/content/images/frontcover/93tIAwAAQBAJ?fife=w200-h300) ![Essential Scrum: A Practical Guide to the Most Popular Agile Process](https://books.google.com/books/content/images/frontcover/3vGEcOfCkdwC?fife=w200-h300)
+Make the reports concise but yet specific: **Direct to the point**.
