@@ -36,7 +36,7 @@ Next is to analyze what needs to be done to fulfill the requirements:
 * What are the skills (and knowledge) needed?
 * How long will it be developed?
 
-If there are blockers found (it will take too long), communicate to the immediate superior immediately. Know where to put (or how to put) the solutions also to make the overall architecture and design pattern consistent and stable. Here are some architectural patterns:
+If there are blockers found (or it will take too long), communicate to the immediate superior immediately. Know where to put (or how to put) the solutions also to make the overall architecture and design pattern consistent and stable. Here are some architectural patterns:
 
 * [Microservices](https://en.wikipedia.org/wiki/Microservices)
 * [Model–view–controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
